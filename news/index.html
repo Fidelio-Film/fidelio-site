@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fidelio News: announcements of films on 4K UHD, Blu-ray and DVD from studios and independent labels, edition by edition.">
+<title>Fidelio News</title>
+<meta property="og:site_name" content="Fidelio"><meta property="og:type" content="website">
+<meta property="og:title" content="Fidelio News"><meta property="og:description" content="Announcements of films on 4K UHD, Blu-ray and DVD from studios and independent labels, edition by edition.">
+<meta property="og:url" content="https://fidelio.film/news/"><meta property="og:image" content="https://fidelio.film/assets/link-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/fidelio-app-icon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/page.css">
+<style>
+.items{list-style:none;padding:0;margin:0 0 8px}
+.items li{padding:14px 0;border-bottom:1px solid var(--line);margin:0}
+.items .h{font-family:var(--serif);font-size:1.3rem;line-height:1.25;display:block}
+.items .m{display:block;color:var(--muted);font-size:.88rem;margin-top:4px}
+.items .s{display:block;margin-top:6px;font-size:.98rem}
+.masthead{font-size:.95rem}
+.masthead dt{color:var(--muted);font-style:italic;margin-top:8px}
+.masthead dd{margin:0}
+</style>
+</head><body><div class="wrap">
+<header><p class="mark"><a href="/">Fidelio</a></p></header>
+<article>
+  <p class="eyebrow">Fidelio News</p>
+  <h1>Films on disc, announced edition by edition</h1>
+
+  <p>Fidelio News reports announcements of films coming to 4K UHD, Blu-ray and DVD, from the major studios and the independent labels: street dates, specifications, special features and packaging, for each edition. Every item runs in the Today feed of the <a href="/what-fidelio-is">Fidelio</a> iPhone app, and the latest appear here.</p>
+
+  <h2 id="latest">Latest</h2>
+  <ul class="items" id="items"></ul>
+  <p class="dated" id="empty" hidden>The latest items appear here.</p>
+  <noscript><p class="dated">The list of latest items needs JavaScript. Every item also runs in the Fidelio app.</p></noscript>
+
+  <h2 id="standards">How we work</h2>
+  <ul>
+    <li>Every item names and links the studio's or label's own announcement.</li>
+    <li>We report what has been announced. When a detail changes, we update the item and say so.</li>
+    <li>Press artwork appears only with the news item it was sent for.</li>
+    <li>Some store links in the app are affiliate links. No studio, label or store pays to be covered, and a commission never decides what we report. See <a href="/about.html#how-paid">how Fidelio is paid</a>.</li>
+    <li>Corrections go to <a href="mailto:news@fidelio.film">news@fidelio.film</a>. We fix errors the same day.</li>
+  </ul>
+
+  <h2 id="press">For publicists</h2>
+  <p>Please add <a href="mailto:news@fidelio.film"><strong>news@fidelio.film</strong></a> to your home-entertainment press-release and artwork lists. We cover US and UK releases from the majors and from independent and boutique labels, new films and catalog titles alike.</p>
+
+  <h2 id="masthead">Masthead</h2>
+  <dl class="masthead">
+    <dt>Published by</dt><dd>Fidelio Cinema LLC</dd>
+    <dt>Founder</dt><dd>Nick Murchison</dd>
+    <dt>News and press releases</dt><dd><a href="mailto:news@fidelio.film">news@fidelio.film</a></dd>
+    <dt>Rights and images</dt><dd><a href="mailto:rights@fidelio.film">rights@fidelio.film</a></dd>
+  </dl>
+</article>
+<footer><a href="/">Home</a><a href="/what-fidelio-is">What Fidelio is</a><a href="/news/">News</a><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms">Terms</a><a href="/buying-links">Buying links</a><a href="/support.html">Support</a><span style="margin-inline:10px">© 2026 Fidelio Cinema LLC</span></footer>
+</div>
+<script>
+// Items come from /news/items.json: [{"date":"2026-11-27","headline":"…","label":"…","format":"4K UHD","street":"2027-02-10","summary":"…","source":"https://…"}], newest first.
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}catch(e){return d}};
+fetch('/news/items.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(list=>{
+  const ul=document.getElementById('items');
+  if(!Array.isArray(list)||!list.length){document.getElementById('empty').hidden=false;return}
+  ul.innerHTML=list.slice(0,30).map(i=>'<li><span class="h">'+esc(i.headline)+'</span>'+
+    '<span class="m">'+[fmt(i.date),esc(i.label),esc(i.format),i.street?'Street date '+fmt(i.street):''].filter(Boolean).join(' · ')+'</span>'+
+    (i.summary?'<span class="s">'+esc(i.summary)+'</span>':'')+
+    (i.source&&/^https:\/\//.test(i.source)?'<span class="m"><a href="'+esc(i.source)+'" rel="noopener">Announcement</a></span>':'')+'</li>').join('');
+}).catch(()=>{document.getElementById('empty').hidden=false});
+</script>
+</body></html>
