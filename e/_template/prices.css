@@ -1,0 +1,9 @@
+/* The public edition page's additions to /assets/edition.css (Nick, Tue 1 Dec 2026, issue #1021 D): every price with the time it was last checked, and the "Open in Fidelio" button. Fidelio's colors, Caslon for the values, gray Inter for the check time, a square ink outline for the button (the Fidelio House Style). Bump the ?v= on the stylesheet link in edition.template.html whenever this changes. */
+.open-app{margin:22px 0 0;text-align:center}
+.open-button{display:inline-block;box-sizing:border-box;min-height:44px;line-height:20px;padding:12px 24px;font-family:var(--inter);font-weight:500;font-size:13px;color:var(--ink);border:1px solid var(--ink);border-radius:0;text-decoration:none}
+.open-button:hover{background:rgba(25,25,21,.05)}
+.prices{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.price{display:grid;grid-template-columns:1fr auto;column-gap:16px;row-gap:2px;align-items:baseline}
+.price .store{font-family:var(--caslon);font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+.price .amount{font-family:var(--caslon);font-size:20px;line-height:1.3;text-align:right;white-space:nowrap}
+.price .checked{grid-column:1 / -1;font-family:var(--inter);font-size:12px;line-height:1.4;color:var(--gray)}
