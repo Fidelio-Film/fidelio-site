@@ -1,0 +1,27 @@
+{
+  "_comment": "The data one public edition page is rendered from (edition.template.html, Mustache-style). Made up; the Data Steward's job fills the same shape from the catalog's public-facts export. Every key but title and slug may be left out: a section whose data is missing is left out whole.",
+  "slug": "a-made-up-film-4k",
+  "title": "A Made-up Film",
+  "format": "4K",
+  "label": "A Made-up Label",
+  "byline": true,
+  "director": "A. Made-up Director",
+  "year": 1984,
+  "cover": { "width": 1035, "height": 1200, "credit": "Courtesy of A Made-up Label." },
+  "prices": {
+    "has_links": true,
+    "items": [
+      { "store": "A Made-up Label", "amount": "$39.96", "checked": "Dec 1, 9:10 a.m. PT", "buy_url": "https://example.com/buy" },
+      { "store": "A Made-up Store", "amount": "$31.49", "checked": "Nov 24, 4:05 p.m. PT" }
+    ]
+  },
+  "specs": {
+    "rows": [
+      { "label": "Label", "value": "A Made-up Label" },
+      { "label": "Format", "value": "4K" },
+      { "label": "Release date", "value": "Nov 24, 2026" },
+      { "label": "Runtime", "value": "117 min" }
+    ]
+  },
+  "features": { "items": ["Audio commentary", "Original trailer"], "source": "As listed by A Made-up Label." }
+}
