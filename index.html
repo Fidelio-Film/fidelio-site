@@ -226,7 +226,7 @@ footer a{color:var(--grey)}
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt = d => { const [y,m,dd] = String(d).split('-').map(Number); return new Date(y, m-1, dd).toLocaleDateString('en-US',{month:'long',day:'numeric'}); };
   fetch('/news/items.json').then(r => r.ok ? r.json() : []).then(items => {
-    const top = (Array.isArray(items) ? items : []).filter(i => i && i.headline).sort((a,b) => String(b.date).localeCompare(String(a.date))).slice(0,3);
+    const top = (Array.isArray(items) ? items : []).filter(i => i && i.headline).sort((a,b) => String(b.date).localeCompare(String(a.date))).filter((i,_,arr) => { const seen = (arr._s = arr._s || new Set()); if (seen.has(i.label)) return false; seen.add(i.label); return true; }).slice(0,3);
     if (!top.length) return;
     document.getElementById('news').innerHTML = top.map(i =>
       `<li><span class="d">${esc(fmt(i.date))}${i.label ? ' · ' + esc(i.label) : ''}</span><a href="/news/">${esc(i.headline)}</a></li>`).join('');
