@@ -1,0 +1,122 @@
+/* Insights: a repertory cinema's printed programme for the week. Private; noindex.
+   Paper, ink, grey, one panel, navy for kickers and dates, green only for good news. No red. */
+:root{
+  --paper:#f5f1e8; --ink:#191915; --grey:#6b655c; --panel:#ebe5d8; --navy:#1f2d4a; --green:#3f6248;
+  --hair:#c9c3b6; /* hairline: paper stepped toward ink, rules only */
+  --display:"Libre Caslon Display","Libre Caslon Text",Georgia,serif;
+  --text:"Libre Caslon Text",Georgia,serif;
+  --label:Inter,system-ui,-apple-system,sans-serif;
+  --gap:40px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.6;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.sheet{max-width:760px;margin:0 auto;padding:28px clamp(18px,5vw,40px) 64px}
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+a{color:inherit}
+
+/* Masthead: the wordmark, then the issue line, then one hairline (the paper's rule). */
+.masthead{text-align:center;padding-bottom:20px;border-bottom:1px solid var(--ink);margin-bottom:var(--gap)}
+.wordmark{display:inline-block}
+.wordmark img{display:block;width:min(230px,56vw);height:auto;margin:0 auto}
+.issue{font-style:italic;color:var(--navy);font-size:1.05rem;margin:14px 0 0}
+
+/* Each section: opener in tracked capitals, centred; one plain reading beneath it. */
+section{margin-bottom:var(--gap)}
+.opener{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.14em;text-align:center;
+  font-size:clamp(1.05rem,3.4vw,1.35rem);line-height:1.25;margin:0;padding-left:.14em}
+.reading{font-style:italic;text-align:center;color:var(--ink);margin:10px auto 26px;max-width:32rem;text-wrap:balance}
+.quiet{color:var(--grey);font-style:italic;text-align:center;margin:0;padding:18px 0}
+.small{font-family:var(--label);font-size:11px;letter-spacing:.04em;color:var(--grey);font-variant-numeric:tabular-nums}
+.when{color:var(--navy);font-style:italic}
+.good{color:var(--green)}
+.note{color:var(--grey);font-size:.88rem;font-style:italic;text-align:center;margin:14px 0 0}
+
+/* This week: four numbers. */
+.figures{display:grid;grid-template-columns:1fr 1fr;gap:28px 16px;margin:0;padding:0;list-style:none;text-align:center}
+.figures .n{font-family:var(--display);font-size:clamp(2.9rem,12vw,4.2rem);line-height:1;letter-spacing:-.01em;
+  font-variant-numeric:lining-nums tabular-nums;display:block}
+.figures .l{display:block;margin-top:8px;font-size:.98rem}
+.figures .d{display:block;margin-top:2px;font-size:.88rem;font-style:italic;color:var(--grey)}
+.figures .d.good{color:var(--green)}
+@media (min-width:640px){.figures{grid-template-columns:repeat(4,1fr);gap:16px}}
+
+/* A programme listing: name, dot leader, figure. */
+.listing{list-style:none;margin:0;padding:0}
+.listing li{display:flex;align-items:baseline;gap:8px;padding:7px 0}
+.listing .name{flex:none;max-width:68%}
+.listing .lead{flex:1 1 auto;min-width:12px;border-bottom:1px dotted #a39d90;align-self:flex-start;height:1.05em}
+.listing .fig{flex:none;font-variant-numeric:lining-nums tabular-nums;text-align:right}
+.listing .sub{display:block;font-size:.86rem;color:var(--grey);font-style:italic;line-height:1.35}
+.listing .sub.good{color:var(--green)}
+.listing .fig .small{display:block}
+.listing .nodata{flex:none;color:var(--grey);font-style:italic;font-size:.92rem}
+
+/* Charts are inline SVG; type in them is Inter, small, in text colours only. */
+.chart{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--label);font-size:11px;fill:var(--grey);font-variant-numeric:tabular-nums}
+.chart .axis{stroke:var(--hair);stroke-width:1}
+.chart .col{fill:#b9b3a6}
+.chart .col.now{fill:var(--ink)}
+.chart .peak{fill:var(--ink)}
+.chart .col:hover,.chart .col:focus{fill:var(--navy)}
+.legend{display:flex;gap:18px;justify-content:center;font-family:var(--label);font-size:11px;color:var(--grey);margin:10px 0 0}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+details{margin-top:14px;text-align:center}
+summary{cursor:pointer;color:var(--grey);font-style:italic;font-size:.9rem}
+details table{margin:12px auto 0;font-size:.88rem}
+
+/* Returning-by-first-week grid: one hue, light to dark; the number is always printed. */
+.scroll{overflow-x:auto;margin-top:30px;-webkit-overflow-scrolling:touch}
+.grid{border-collapse:separate;border-spacing:2px;margin:0 auto;min-width:100%;font-variant-numeric:lining-nums tabular-nums}
+.grid caption{caption-side:top;text-align:left;font-style:italic;color:var(--grey);font-size:.9rem;padding-bottom:8px}
+.grid th{font-family:var(--label);font-weight:500;font-size:11px;color:var(--grey);text-align:center;padding:2px 4px}
+.grid th.row{width:112px;text-align:left;line-height:1.25;font-family:var(--text);font-style:italic;font-weight:400;font-size:.92rem;color:var(--navy);white-space:nowrap;padding-right:8px}
+.grid th.row .small{display:block}
+.grid td{text-align:center;font-family:var(--label);font-size:12px;height:34px;min-width:40px;padding:0 2px}
+.grid td.size{background:none;color:var(--grey);font-size:11px}
+.grid td.none{background:none}
+
+/* The membership steps and the scan meter. */
+.steps{list-style:none;margin:0;padding:0}
+.steps li{padding:10px 0}
+.steps .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.steps .bar{height:6px;background:var(--panel);margin-top:6px}
+.steps .bar b{display:block;height:100%;background:var(--ink)}
+.steps li:last-child .bar b{background:var(--green)}
+.steps .of{font-size:.86rem;color:var(--grey);font-style:italic}
+.meter{margin:6px 0 0;position:relative;padding-top:22px}
+.meter .track{height:14px;background:var(--panel);position:relative}
+.meter .fill{position:absolute;left:0;top:0;bottom:0;background:var(--navy)}
+.meter .fill.pass{background:var(--green)}
+.meter .gate{position:absolute;top:-6px;bottom:-6px;width:1px;background:var(--ink)}
+.meter .gate span{position:absolute;top:-17px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:var(--label);font-size:11px;color:var(--ink)}
+.meter .ends{display:flex;justify-content:space-between;margin-top:6px}
+.big{font-family:var(--display);font-size:2.4rem;line-height:1;font-variant-numeric:lining-nums}
+.meter-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.missed{margin-top:30px}
+.missed h3,.sayings h3{font-family:var(--text);font-style:italic;font-weight:400;font-size:1.05rem;color:var(--navy);margin:0 0 4px;text-align:center}
+.gtin{font-family:var(--label);font-size:13px;letter-spacing:.03em;font-variant-numeric:tabular-nums}
+
+/* What they're saying: counts as a listing; the latest messages on the one panel. */
+.sayings .panel{background:var(--panel);padding:22px clamp(16px,4vw,28px);margin-top:30px}
+.sayings blockquote{margin:0;padding:12px 0}
+.sayings blockquote+blockquote{border-top:1px solid var(--hair)}
+.sayings blockquote p{margin:0;text-wrap:pretty}
+.sayings cite{display:block;margin-top:4px;font-style:normal;font-family:var(--label);font-size:11px;color:var(--navy);letter-spacing:.02em}
+
+/* Sign-in and the closed door. */
+.gate-screen{text-align:center;padding:36px 0 12px}
+.gate-screen h1{margin:0}
+.signin{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);border:0;border-radius:0;
+  font-family:var(--label);font-size:15px;font-weight:500;padding:13px 24px;cursor:pointer;margin-top:22px;min-height:44px}
+.signin svg{width:16px;height:16px;fill:currentColor}
+.signin[disabled]{opacity:.5;cursor:default}
+.status{text-align:center;color:var(--grey);font-style:italic}
+.preview-band{background:var(--panel);color:var(--ink);text-align:center;font-family:var(--label);font-size:12px;padding:8px 12px;margin:-8px 0 28px}
+.colophon{border-top:1px solid var(--hair);margin-top:var(--gap);padding-top:14px;text-align:center;color:var(--grey);font-size:.86rem;font-style:italic}
+.colophon p{margin:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.signin{display:none}}
