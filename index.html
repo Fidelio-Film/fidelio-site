@@ -20,84 +20,87 @@
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
 /* Launch home (Dec 2026). Brand only: paper, ink, grey, panel, mat, navy; red for Pre-order/Download alone.
-   Type: Libre Caslon Display (openers, caps), Libre Caslon Text (reading, titles in italic), Inter (buttons, labels).
-   Opening B "The programme": wordmark, brand line, the one action inside an ADMIT ONE stub.
-   To switch the button on launch day: change BUY_TEXT below ("Pre-order" -> "Download"). */
+   Type: Libre Caslon Display (openers, caps; display lines), Libre Caslon Text (reading; italic only for film titles and the brand line), Inter (buttons, labels).
+   Opening B "The programme": wordmark, brand line, the one action inside an ADMIT ONE stub. Signature: the stub's dashed tear line.
+   Spacing on a 4px grid: 4 8 12 16 20 24 32 40 48 64 96.
+   Launch day: change BUY_TEXT below ("Pre-order" -> "Download") and the two .js-buy labels. */
 :root{color-scheme:light;--paper:#f5f1e8;--ink:#191915;--grey:#6b655c;--panel:#ebe5d8;--mat:#f8f4eb;--hair:#c4bcae;--navy:#1f2d4a;--red:#a51f24;--green:#3f6248;--disp:"Libre Caslon Display",Georgia,serif;--text:"Libre Caslon Text",Georgia,serif;--ui:Inter,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
+p{margin:0 0 16px}
 .wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
-.opener{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.14em;text-align:center;font-size:clamp(1.05rem,2.2vw,1.35rem);margin:0 0 32px;text-wrap:balance}
-.buy{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;font:600 16px/1 var(--ui);text-decoration:none;padding:16px 22px;min-height:48px}
+.opener{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.14em;text-align:center;font-size:clamp(1.05rem,2.2vw,1.35rem);line-height:1.3;margin:0 0 40px;text-wrap:balance}
+.buy{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;font:600 16px/1 var(--ui);text-decoration:none;padding:16px 24px;min-height:48px;transition:background-color .15s ease}
 .buy:hover{background:#8e1a1f}
 .sub{font:400 14px/1.4 var(--ui);color:var(--grey);margin:12px 0 0}
-.sample{font:400 13px/1.4 var(--ui);color:var(--grey);margin-top:10px;text-align:center}
+.cap{font:400 13px/1.4 var(--ui);color:var(--grey);margin:12px 0 0;text-align:center}
 .t{font-style:italic}
-.m{font:400 13px/1.4 var(--ui);color:var(--grey);display:block;margin-top:3px}
+.m{font:400 13px/1.4 var(--ui);color:var(--grey);display:block;margin-top:4px}
 a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
-:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+:focus-visible{outline:2px solid var(--navy);outline-offset:4px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
-.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px;font:400 15px var(--ui)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:20px}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 24px;font:400 15px var(--ui)}
 .nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
 @media(max-width:600px){.nav{flex-direction:column}.nav ul{justify-content:center}}
 
-.hero{text-align:center;padding:clamp(40px,8vw,110px) 16px clamp(48px,8vw,100px)}
+.hero{text-align:center;padding:clamp(40px,8vw,96px) 16px clamp(48px,8vw,96px)}
 .hero h1{margin:0}
 .hero h1 img{width:min(560px,80vw);margin:0 auto}
-.tag{font-style:italic;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.15;margin:18px 0 0}
-.stub{display:inline-grid;grid-template-columns:auto auto;margin-top:34px;border:1px solid var(--ink);text-align:left;background:var(--mat)}
-.stub .l{padding:16px 22px;border-right:2px dashed var(--hair);font:600 12px/1.5 var(--ui);letter-spacing:.12em;color:var(--navy);display:grid;place-content:center;text-align:center}
-.stub .l span{display:block;font:400 20px/1.3 var(--disp);letter-spacing:.06em;color:var(--ink)}
+.tag{font-style:italic;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.2;margin:20px 0 0}
+.stub{display:inline-grid;grid-template-columns:auto auto;margin-top:40px;border:1px solid var(--ink);text-align:left;background:var(--mat)}
+.stub .l{padding:16px 24px;border-right:2px dashed var(--hair);font:600 12px/1.5 var(--ui);letter-spacing:.12em;color:var(--navy);display:grid;place-content:center;text-align:center}
+.stub .l span{display:block;font:400 20px/1.3 var(--disp);letter-spacing:.06em;color:var(--ink);margin-top:4px}
 .stub .r{padding:16px}
 @media(max-width:600px){.stub{grid-template-columns:1fr}.stub .l{border-right:0;border-bottom:2px dashed var(--hair)}}
 
 .band{padding-block:clamp(48px,7vw,96px)}
 .band.p{background:var(--panel)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
-.two.flip>:first-child{order:2}
-.copy h2{font-family:var(--text);font-style:italic;font-weight:400;font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.1;margin:0 0 16px;text-wrap:balance}
-.copy p{max-width:32rem;margin:0 0 14px}
-@media(max-width:760px){.two{grid-template-columns:1fr}.two.flip>:first-child{order:0}}
+.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,96px);align-items:center;max-width:1040px;margin:0 auto}
+.wide .copy{font-size:1.15rem;line-height:1.55}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.pair .opener{margin-bottom:24px}
+.pair .copy{max-width:30rem;margin:0 auto 32px}
+@media(max-width:760px){.wide,.pair{grid-template-columns:1fr}}
 
-.phone{width:min(340px,100%);margin:0 auto;background:var(--paper);border:1px solid var(--ink);padding:22px 20px 20px;font-size:15px}
-.sh{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;margin-bottom:16px}
-.mat{background:var(--mat);border:1px solid var(--hair);padding:10px;aspect-ratio:3/4}
-.mat i{display:block;width:100%;height:100%;background:var(--navy)}
-.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--hair);padding:11px 0;font:400 14px/1.3 var(--ui)}
+.phone{width:min(400px,100%);margin:0 auto;background:var(--paper);border:1px solid var(--ink);padding:24px 20px 20px;font-size:15px}
+.sh{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;margin-bottom:16px}
+.mat{background:var(--mat);border:1px solid var(--hair);padding:8px;aspect-ratio:3/4;display:grid}
+.mat b{background:var(--panel);display:grid;place-items:end start;padding:8px;font:italic 400 11px/1.2 var(--text);color:var(--ink)}
+.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--hair);padding:12px 0;font:400 14px/1.3 var(--ui)}
 .row span:first-child{color:var(--grey)}
 .ok{color:var(--green);font-weight:600}
-.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
-.btns span{border:1px solid var(--ink);text-align:center;padding:11px 6px;font:600 13px var(--ui)}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.btns span{border:1px solid var(--ink);text-align:center;padding:12px 8px;font:600 13px var(--ui)}
 .shelf{width:min(420px,100%);margin:0 auto;border:1px solid var(--ink);background:var(--paper)}
 .shelf div{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:baseline;padding:12px 16px;border-top:1px solid var(--hair)}
 .shelf div:first-child{border-top:0}
-.no{font:600 12px var(--ui);color:var(--navy);letter-spacing:.04em}
-.show{width:min(400px,100%);margin:0 auto;border:1px solid var(--ink);background:var(--mat);display:grid;grid-template-columns:1fr auto}
-.show .a{padding:18px 20px}
-.show .b{border-left:2px dashed var(--hair);padding:18px 16px;text-align:center;font:600 12px/1.5 var(--ui);color:var(--navy);display:grid;place-content:center}
-.show .b span{display:block;font:400 26px/1 var(--disp);color:var(--ink)}
-.kick{font:600 12px var(--ui);color:var(--navy);margin-bottom:6px}
+.no{font:600 12px var(--ui);color:var(--navy);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.show{width:min(420px,100%);margin:0 auto;border:1px solid var(--ink);background:var(--mat);display:grid;grid-template-columns:1fr auto}
+.show .a{padding:20px}
+.show .b{border-left:2px dashed var(--hair);padding:20px 16px;text-align:center;font:600 12px/1.5 var(--ui);color:var(--navy);display:grid;place-content:center}
+.show .b span{display:block;font:400 28px/1 var(--disp);color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
+.kick{font:600 12px var(--ui);color:var(--navy);margin-bottom:8px}
 
-.house{max-width:40rem;margin:0 auto;text-align:center}
-.house h2:not(.opener){font-family:var(--text);font-style:italic;font-weight:400;font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.1;margin:0 0 16px}
-.house ul{list-style:none;padding:0;margin:20px 0;display:grid;gap:8px}
-.house .price{font:400 15px/1.5 var(--ui);color:var(--grey)}
+.house{max-width:32rem;margin:0 auto}
+.house ul{padding-left:20px;margin:0 0 24px}
+.house li{margin-bottom:8px}
+.house .price{font:400 15px/1.5 var(--ui);color:var(--grey);margin:0}
 
-.news{list-style:none;padding:0;margin:0 auto;max-width:56rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.news{list-style:none;padding:0;margin:0 auto;max-width:56rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .news li{border-top:1px solid var(--ink);padding-top:12px}
 .news .d{font:400 13px var(--ui);color:var(--navy)}
-.news a{display:block;font-size:1.1rem;line-height:1.3;margin-top:6px;text-decoration:none}
+.news a{display:block;font-size:1.1rem;line-height:1.3;margin-top:8px;text-decoration:none}
 .news a:hover{text-decoration:underline}
-.more{text-align:center;margin-top:28px;font:400 15px var(--ui)}
+.more{text-align:center;margin:32px 0 0;font:400 15px var(--ui)}
 @media(max-width:760px){.news{grid-template-columns:1fr}}
 
-.end{text-align:center;padding-block:clamp(56px,8vw,104px)}
-.end .big{font-style:italic;font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.15;margin:0 0 24px}
+.end{text-align:center;padding-block:clamp(64px,8vw,96px)}
+.end .big{font:400 clamp(1.6rem,3.4vw,2.4rem)/1.2 var(--disp);margin:0 0 24px}
 footer{border-top:1px solid var(--ink);padding-block:20px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:400 14px var(--ui);color:var(--grey)}
-footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
 footer a{color:var(--grey)}
 </style>
 </head><body>
@@ -119,85 +122,78 @@ footer a{color:var(--grey)}
 <section class="band" aria-labelledby="s1">
   <div class="wrap">
     <h2 class="opener" id="s1">Right copy. Fair price. Plays on yours.</h2>
-    <div class="two">
+    <div class="wide">
       <div class="copy">
-        <h2>Know the edition before you buy it</h2>
         <p>Point your iPhone at the barcode on any disc, in a store or at home. Fidelio finds that exact release: the label, the format, the extras, and every other edition of the film beside it.</p>
-        <p>It shows today's price at the stores you follow, and says plainly whether the disc will play on the player you own, or what it needs.</p>
+        <p>It shows today&rsquo;s price at the stores you follow, and says plainly whether the disc will play on the player you own, or what it needs.</p>
       </div>
-      <div><!-- SCREENSHOT SLOT 1: scan sheet from build 104 -->
-        <div class="phone" role="img" aria-label="The scan sheet, with sample edition and price">
-          <div class="sh"><div class="mat"><i></i></div><div><span class="t" style="font-size:1.25rem;line-height:1.15">Night of the Hunter</span><span class="m">Sample Label · 4K · 2026</span></div></div>
+      <figure style="margin:0"><!-- SCREENSHOT SLOT 1: scan sheet from build 104 -->
+        <div class="phone" role="img" aria-label="The scan sheet, with a sample edition and price">
+          <div class="sh"><div class="mat"><b>Night of the Hunter</b></div><div><span class="t" style="font-size:1.3rem;line-height:1.2">Night of the Hunter</span><span class="m">Sample Label · 4K · 2026</span></div></div>
           <div class="row"><span>The price</span><span>$29.99, lowest today</span></div>
           <div class="row"><span>Plays on</span><span class="ok">Your PS5</span></div>
           <div class="btns"><span>Add to Library</span><span>Add to Wishlist</span></div>
         </div>
-        <p class="sample">Sample edition and price.</p>
-      </div>
+        <figcaption class="cap">Sample edition and price</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section class="band p" aria-labelledby="s2">
-  <div class="wrap">
-    <h2 class="opener" id="s2">Your shelf, your order</h2>
-    <div class="two flip">
+<section class="band p" aria-label="Your shelf, and the people you share it with">
+  <div class="wrap pair">
+    <div>
+      <h2 class="opener" id="s2">Your shelf, your order</h2>
       <div class="copy">
-        <h2>The shelf as you keep it</h2>
         <p>Every disc you own, edition by edition, with its own Shelf Number. Sort by label, director, title or spine number, and Fidelio keeps it that way.</p>
         <p>Log what you watched and on which disc. Keep a wishlist of the exact editions you want, and hear when they open for pre-order.</p>
       </div>
-      <div><!-- SCREENSHOT SLOT 2: Library from build 104 -->
+      <figure style="margin:0"><!-- SCREENSHOT SLOT 2: Library from build 104 -->
         <div class="shelf" role="img" aria-label="A Library, with sample discs">
           <div><span class="no">Nº 0327</span><span><span class="t">Basket Case</span><span class="m">Arrow Video · 4K</span></span></div>
           <div><span class="no">Nº 0328</span><span><span class="t">Freeway</span><span class="m">Vinegar Syndrome · 4K + Blu-ray</span></span></div>
           <div><span class="no">Nº 0329</span><span><span class="t">American Gigolo</span><span class="m">Arrow Video · 4K</span></span></div>
           <div><span class="no">Nº 0330</span><span><span class="t">The House on Sorority Row</span><span class="m">MVD Visual · Blu-ray</span></span></div>
         </div>
-        <p class="sample">Sample shelf.</p>
-      </div>
+        <figcaption class="cap">Sample shelf</figcaption>
+      </figure>
     </div>
-  </div>
-</section>
-
-<section class="band" aria-labelledby="s3">
-  <div class="wrap">
-    <h2 class="opener" id="s3">The Lobby and Film Societies</h2>
-    <div class="two">
+    <div>
+      <h2 class="opener" id="s3">The Lobby and Film Societies</h2>
       <div class="copy">
-        <h2>Nobody keeps a shelf alone</h2>
         <p>Post your stack and your shelves in the Lobby, with a note on an edition or a short video. Start a Film Society with friends, plan a showing at home, count the seats and settle whose disc it is.</p>
         <p>Lend a disc to someone in your society, and Fidelio keeps track of who has it.</p>
       </div>
-      <div><!-- SCREENSHOT SLOT 3: a Film Society showing from build 104 -->
+      <figure style="margin:0"><!-- SCREENSHOT SLOT 3: a Film Society showing from build 104 -->
         <div class="show" role="img" aria-label="A showing, sample">
-          <div class="a"><div class="kick">Saturday, 8 p.m.</div><div class="t" style="font-size:1.25rem">Vertigo</div><span class="m">Your disc · Snacks: three of six claimed</span></div>
+          <div class="a"><div class="kick">Saturday, 8 p.m.</div><div class="t" style="font-size:1.3rem">Vertigo</div><span class="m">Your disc · Snacks: three of six claimed</span></div>
           <div class="b">SEATS<span>4/6</span></div>
         </div>
-        <p class="sample">Sample showing.</p>
-      </div>
+        <figcaption class="cap">Sample showing</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section class="band p" aria-labelledby="s4">
-  <div class="wrap house">
+<section class="band" aria-labelledby="s4">
+  <div class="wrap">
     <h2 class="opener" id="s4">Fidelio House</h2>
-    <h2>A seat in the house</h2>
-    <p>Your collection is free. Membership is for people who want more from it:</p>
-    <!-- PERKS: must match the submitted build (House Manager to confirm for 104) -->
-    <ul>
-      <li>A Founding Member stub beside your name, with your member number</li>
-      <li>Film stills on your Lobby Cards</li>
-      <li>Shelf reads: show Fidelio a photo of your shelves</li>
-      <li>A daily round-up of price drops, sales and pre-orders</li>
-      <li>Instant alerts when an edition on your wishlist drops in price</li>
-    </ul>
-    <p class="price">$14.99 a year for Founding Members who join by March 31, 2027, kept for as long as it renews; $19.99 a year after that. One membership per household, with a 14-day free trial.</p>
+    <div class="house">
+      <p>Your collection is free. Membership gives you a seat in the house:</p>
+      <!-- PERKS: must match the submitted build (House Manager to confirm for 104) -->
+      <ul>
+        <li>A Founding Member stub beside your name, with your member number</li>
+        <li>Film stills on your Lobby Cards</li>
+        <li>Shelf reads: show Fidelio a photo of your shelves</li>
+        <li>A daily round-up of price drops, sales and pre-orders</li>
+        <li>Instant alerts when an edition on your wishlist drops in price</li>
+      </ul>
+      <p class="price">$14.99 a year for Founding Members who join by March 31, 2027, kept for as long as it renews; $19.99 a year after that. One membership per household, with a 14-day free trial.</p>
+    </div>
   </div>
 </section>
 
-<section class="band" aria-labelledby="s5">
+<section class="band p" aria-labelledby="s5">
   <div class="wrap">
     <h2 class="opener" id="s5">Fidelio News</h2>
     <ul class="news" id="news">
