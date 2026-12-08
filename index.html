@@ -1,121 +1,236 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light">
 <meta name='impact-site-verification' value='48d40fcb-ddb4-4196-b01d-cd81edc25c84'>
-<meta name="theme-color" content="#f5f1e8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Fidelio: exact-edition wishlists and collections for boutique disc collectors. By invitation.">
-<meta property="og:image" content="https://fidelio.film/hero.jpg">
-<title>Fidelio Waitlist</title>
-<meta property="og:title" content="Fidelio"><meta property="og:description" content="Fidelio: exact-edition wishlists and collections for boutique disc collectors. By invitation.">
-<meta property="og:url" content="https://fidelio.film/"><meta name="twitter:card" content="summary_large_image">
 <meta name="fo-verify" content="0d99a887-f5e5-45a6-94d4-6f718758223b">
 <meta name='impact-site-verification' value='f311a27d-b6c7-4bba-8cfc-2d8bf7e69d89'>
+<meta name="theme-color" content="#f5f1e8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6825584908">
+<title>Fidelio · For the shelf, not the stream.</title>
+<meta name="description" content="Fidelio is an iPhone app for people who keep films on disc. Scan a barcode to see the exact edition, today's price and whether it plays on yours. Free on the App Store.">
+<link rel="canonical" href="https://fidelio.film/">
+<meta property="og:site_name" content="Fidelio"><meta property="og:type" content="website">
+<meta property="og:title" content="Fidelio · For the shelf, not the stream.">
+<meta property="og:description" content="An iPhone app for people who keep films on disc. Free on the App Store.">
+<meta property="og:url" content="https://fidelio.film/"><meta property="og:image" content="https://fidelio.film/assets/link-preview.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/fidelio-app-icon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
-/* Two-column cover: invitation form left, shelf photograph right; hairline rules top and bottom */
-:root{
-  --paper:#f5f1e8; --ink:#191915; --muted:#6b655c; --rule:#2a2924; --line:#b9b5ac;
-  --owned:#2f5a45; --navy:#22305a;
-  color-scheme:light;
-  --display:"Playfair Display",Georgia,serif;
-  --serif:"Cormorant Garamond","Libre Caslon Text",Georgia,serif;
-  --text:"Libre Caslon Text",Georgia,serif;
-}
-body{background:var(--paper);color:var(--ink);font-family:var(--text)}
-.wrap{max-width:1180px;margin:0 auto;padding-inline:clamp(16px,4vw,48px);padding-block:20px 28px}
-header{text-align:center;border-bottom:1px solid var(--rule);padding-block:8px 18px}
-.mark{font-family:var(--display);font-style:italic;font-weight:600;font-size:clamp(3rem,8vw,5.4rem);line-height:1;letter-spacing:-.01em;margin:0}
-main{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start;padding-block:28px 40px}
-.eyebrow{font-family:var(--text);font-style:italic;color:var(--navy);font-size:1.35rem;margin:0 0 14px}
-h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4vw,3.6rem);line-height:1.02;letter-spacing:-.015em;margin:0 0 22px;text-wrap:balance}
-.sub{font-family:var(--serif);font-size:clamp(1.3rem,2vw,1.6rem);line-height:1.3;margin:0 0 24px}
-form{display:grid;gap:18px;max-width:30rem}
-input[type=email]{width:100%;box-sizing:border-box;font:inherit;font-size:1.05rem;padding:15px 16px;background:transparent;color:var(--ink);border:1px solid var(--rule);border-radius:0}
-input[type=email]::placeholder{color:var(--muted)}
-fieldset{border:0;margin:0;padding:0;display:grid;gap:12px}
-legend{font-size:1rem;padding:0;margin-bottom:12px}
-legend em{color:var(--muted);font-size:.9rem;margin-left:6px}
-.opts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:12px 20px}
-.opts.two{grid-template-columns:repeat(2,auto);justify-content:start;column-gap:48px}
-label{display:flex;align-items:center;gap:10px;cursor:pointer}
-input[type=checkbox],input[type=radio]{accent-color:var(--ink);width:18px;height:18px;margin:0}
-.note{font-size:.92rem;margin:0}
-button{font:inherit;font-family:var(--serif);font-size:1.35rem;background:var(--ink);color:var(--paper);border:0;padding:14px;cursor:pointer;border-radius:0}
-button:hover{opacity:.88}
+/* Launch home (Dec 2026). Brand only: paper, ink, grey, panel, mat, navy; red for Pre-order/Download alone.
+   Type: Libre Caslon Display (openers, caps), Libre Caslon Text (reading, titles in italic), Inter (buttons, labels).
+   Opening B "The programme": wordmark, brand line, the one action inside an ADMIT ONE stub.
+   To switch the button on launch day: change BUY_TEXT below ("Pre-order" -> "Download"). */
+:root{color-scheme:light;--paper:#f5f1e8;--ink:#191915;--grey:#6b655c;--panel:#ebe5d8;--mat:#f8f4eb;--hair:#c4bcae;--navy:#1f2d4a;--red:#a51f24;--green:#3f6248;--disp:"Libre Caslon Display",Georgia,serif;--text:"Libre Caslon Text",Georgia,serif;--ui:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
+.opener{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.14em;text-align:center;font-size:clamp(1.05rem,2.2vw,1.35rem);margin:0 0 32px;text-wrap:balance}
+.buy{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;font:600 16px/1 var(--ui);text-decoration:none;padding:16px 22px;min-height:48px}
+.buy:hover{background:#8e1a1f}
+.sub{font:400 14px/1.4 var(--ui);color:var(--grey);margin:12px 0 0}
+.sample{font:400 13px/1.4 var(--ui);color:var(--grey);margin-top:10px;text-align:center}
+.t{font-style:italic}
+.m{font:400 13px/1.4 var(--ui);color:var(--grey);display:block;margin-top:3px}
+a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid var(--navy);outline-offset:3px}
-.thanks{border-top:1px solid var(--line);padding-top:18px;max-width:30rem}
-.thanks p{margin:0 0 8px}
-.thanks .no{font-family:var(--serif);font-size:1.6rem}
-figure{margin:0;padding-top:52px}
-figure img{display:block;width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;max-width:100%}
-figcaption{font-size:.82rem;color:var(--muted);margin-top:10px;font-style:italic}
-.more{font-size:1rem;margin:22px 0 0;max-width:30rem}
-.more a{color:inherit}
-footer{border-top:1px solid var(--rule);text-align:center;padding-top:14px;color:var(--muted);font-size:.95rem;display:flex;flex-wrap:wrap;justify-content:center;row-gap:6px}
-@media (max-width:820px){main{grid-template-columns:1fr}figure{order:-1;padding-top:0;max-width:30rem}.opts{grid-template-columns:repeat(2,auto);justify-content:start;column-gap:40px}}
-</style>
-</head><body><div class="wrap">
-<header><p class="mark">Fidelio</p></header>
-<main>
-  <section>
-    <p class="eyebrow">By invitation</p>
-    <h1>Every edition you own, and every one you’re waiting for</h1>
-    <p class="sub">An iPhone app for film collectors. Keep your collection and wishlist edition by edition.</p>
-    <form id="f" novalidate>
-      <input id="email" type="email" placeholder="Your email" required autocomplete="email" aria-label="Your email">
-      <fieldset><legend>Which labels do you collect? <em>(optional)</em></legend>
-        <div class="opts">
-          <label><input id="l-criterion" type="checkbox" name="label" value="Criterion">Criterion</label>
-          <label><input id="l-kino" type="checkbox" name="label" value="Kino Lorber">Kino Lorber</label>
-          <label><input id="l-arrow" type="checkbox" name="label" value="Arrow">Arrow</label>
-          <label><input id="l-a24" type="checkbox" name="label" value="A24">A24</label>
-          <label><input id="l-shout" type="checkbox" name="label" value="Shout Factory">Shout Factory</label>
-          <label><input id="l-other" type="checkbox" name="label" value="Other">Other</label>
-        </div>
-      </fieldset>
-      <fieldset><legend>iPhone or web? <em>(optional)</em></legend>
-        <div class="opts two">
-          <label><input id="p-iphone" type="radio" name="platform" value="iPhone">iPhone</label>
-          <label><input id="p-web" type="radio" name="platform" value="Web">Web</label>
-        </div>
-      </fieldset>
-      <p class="note">Everyone on the waitlist by March 31, 2027 can join Fidelio House at the founding price whenever their invitation comes, and keep it for as long as their membership renews.</p>
-      <p id="fail" class="note" style="color:var(--navy)" hidden>That didn’t go through. Try again in a moment.</p>
-      <p id="err" class="note" style="color:var(--navy)" hidden>Enter an email address so we can send your invitation.</p>
-      <button type="submit">Request an invitation</button>
-    </form>
-    <p class="more">New to Fidelio? Read <a href="/what-fidelio-is">what Fidelio is</a>, look at <a href="/e/american-gigolo-4k-uhd/">an edition page</a>, read <a href="/news/">Fidelio News</a>, or browse <a href="/picks/">our picks</a>.</p>
-    <div id="thanks" class="thanks" hidden>
-      <p class="no">Your request is in.</p>
-      <p class="note">Invitations go out in order of request, to <span id="who"></span>.</p>
-    </div>
-  </section>
-  <figure>
-    <img src="hero.jpg" alt="A hand holds an iPhone showing Fidelio's edition page for Arrow's Under Siege, shelf number 0327, marked owned, in front of a shelf of boutique discs and the Essential Fellini box">
-  </figure>
-</main>
-<footer><a href="/" style="color:inherit">Waitlist</a><span style="margin-inline:10px">·</span><a href="/what-fidelio-is" style="color:inherit">What Fidelio is</a><span style="margin-inline:10px">·</span><a href="/news/" style="color:inherit">News</a><span style="margin-inline:10px">·</span><a href="/picks/" style="color:inherit">Picks</a><span style="margin-inline:10px">·</span><a href="/about.html" style="color:inherit">About</a><span style="margin-inline:10px">·</span><a href="/privacy.html" style="color:inherit">Privacy</a><span style="margin-inline:10px">·</span><a href="/terms" style="color:inherit">Terms</a><span style="margin-inline:10px">·</span><a href="/buying-links" style="color:inherit">Buying links</a><span style="margin-inline:10px">·</span><a href="/support.html" style="color:inherit">Support</a><span style="margin-inline:10px">·</span>© 2026 Fidelio Cinema LLC</footer>
-</div>
-<script>
-// waitlist.sql retired: the waitlist lives in the catalog project (23 Oct 2026)
-const SUPABASE_URL='https://xtnxvgpbqhzgldrjvvcj.supabase.co';      // catalog project (fidelio-catalog)
-const SUPABASE_KEY='sb_publishable_PYWU8QQ2-URNjayCOcmeRQ_4cMUpa7G';  // publishable key, public, safe to ship
-const f=document.getElementById('f'),e=document.getElementById('email'),err=document.getElementById('err');
-f.addEventListener('submit',ev=>{ev.preventDefault();
-  if(!/^\S+@\S+\.\S+$/.test(e.value)){err.hidden=false;e.focus();return}
-  err.hidden=true;
-  const done=()=>{document.getElementById('who').textContent=e.value;f.hidden=true;document.getElementById('thanks').hidden=false;};
-  if(SUPABASE_URL.startsWith('YOUR')){done();return}
-  const row={email:e.value.trim().toLowerCase(),
-    labels:[...f.querySelectorAll('input[name=label]:checked')].map(x=>x.value),
-    platform:(f.querySelector('input[name=platform]:checked')||{}).value||null};
-  fetch(SUPABASE_URL+'/rest/v1/rpc/join_waitlist',{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json','Content-Profile':'app_api'},body:JSON.stringify({p_email:row.email,p_labels:row.labels,p_platform:row.platform})})
-   .then(r=>{ if(r.ok||r.status===409){done()} else {document.getElementById('fail').hidden=false} })
-   .catch(()=>{document.getElementById('fail').hidden=false});
-});
-</script>
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px;font:400 15px var(--ui)}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+@media(max-width:600px){.nav{flex-direction:column}.nav ul{justify-content:center}}
+
+.hero{text-align:center;padding:clamp(40px,8vw,110px) 16px clamp(48px,8vw,100px)}
+.hero h1{margin:0}
+.hero h1 img{width:min(560px,80vw);margin:0 auto}
+.tag{font-style:italic;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.15;margin:18px 0 0}
+.stub{display:inline-grid;grid-template-columns:auto auto;margin-top:34px;border:1px solid var(--ink);text-align:left;background:var(--mat)}
+.stub .l{padding:16px 22px;border-right:2px dashed var(--hair);font:600 12px/1.5 var(--ui);letter-spacing:.12em;color:var(--navy);display:grid;place-content:center;text-align:center}
+.stub .l span{display:block;font:400 20px/1.3 var(--disp);letter-spacing:.06em;color:var(--ink)}
+.stub .r{padding:16px}
+@media(max-width:600px){.stub{grid-template-columns:1fr}.stub .l{border-right:0;border-bottom:2px dashed var(--hair)}}
+
+.band{padding-block:clamp(48px,7vw,96px)}
+.band.p{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.two.flip>:first-child{order:2}
+.copy h2{font-family:var(--text);font-style:italic;font-weight:400;font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.1;margin:0 0 16px;text-wrap:balance}
+.copy p{max-width:32rem;margin:0 0 14px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.two.flip>:first-child{order:0}}
+
+.phone{width:min(340px,100%);margin:0 auto;background:var(--paper);border:1px solid var(--ink);padding:22px 20px 20px;font-size:15px}
+.sh{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;margin-bottom:16px}
+.mat{background:var(--mat);border:1px solid var(--hair);padding:10px;aspect-ratio:3/4}
+.mat i{display:block;width:100%;height:100%;background:var(--navy)}
+.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--hair);padding:11px 0;font:400 14px/1.3 var(--ui)}
+.row span:first-child{color:var(--grey)}
+.ok{color:var(--green);font-weight:600}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.btns span{border:1px solid var(--ink);text-align:center;padding:11px 6px;font:600 13px var(--ui)}
+.shelf{width:min(420px,100%);margin:0 auto;border:1px solid var(--ink);background:var(--paper)}
+.shelf div{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:baseline;padding:12px 16px;border-top:1px solid var(--hair)}
+.shelf div:first-child{border-top:0}
+.no{font:600 12px var(--ui);color:var(--navy);letter-spacing:.04em}
+.show{width:min(400px,100%);margin:0 auto;border:1px solid var(--ink);background:var(--mat);display:grid;grid-template-columns:1fr auto}
+.show .a{padding:18px 20px}
+.show .b{border-left:2px dashed var(--hair);padding:18px 16px;text-align:center;font:600 12px/1.5 var(--ui);color:var(--navy);display:grid;place-content:center}
+.show .b span{display:block;font:400 26px/1 var(--disp);color:var(--ink)}
+.kick{font:600 12px var(--ui);color:var(--navy);margin-bottom:6px}
+
+.house{max-width:40rem;margin:0 auto;text-align:center}
+.house h2{font-family:var(--text);font-style:italic;font-weight:400;font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.1;margin:0 0 16px}
+.house ul{list-style:none;padding:0;margin:20px 0;display:grid;gap:8px}
+.house .price{font:400 15px/1.5 var(--ui);color:var(--grey)}
+
+.news{list-style:none;padding:0;margin:0 auto;max-width:56rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.news li{border-top:1px solid var(--ink);padding-top:12px}
+.news .d{font:400 13px var(--ui);color:var(--navy)}
+.news a{display:block;font-size:1.1rem;line-height:1.3;margin-top:6px;text-decoration:none}
+.news a:hover{text-decoration:underline}
+.more{text-align:center;margin-top:28px;font:400 15px var(--ui)}
+@media(max-width:760px){.news{grid-template-columns:1fr}}
+
+.end{text-align:center;padding-block:clamp(56px,8vw,104px)}
+.end .big{font-style:italic;font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.15;margin:0 0 24px}
+footer{border-top:1px solid var(--ink);padding-block:20px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:400 14px var(--ui);color:var(--grey)}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer a{color:var(--grey)}
+</style>
+</head><body>
+<header class="wrap nav">
+  <a href="/" aria-label="Fidelio home"><img src="/assets/fidelio-wordmark.svg" alt="Fidelio" width="132" height="31" style="width:132px"></a>
+  <ul><li><a href="/news/">News</a></li><li><a href="/picks/">Picks</a></li><li><a href="/about.html">About</a></li><li><a href="/support.html">Support</a></li></ul>
+</header>
+
+<main>
+<section class="hero" aria-label="Fidelio">
+  <h1><img src="/assets/fidelio-wordmark.svg" alt="Fidelio" width="560" height="133"></h1>
+  <p class="tag">For the shelf, not the stream.</p>
+  <div class="stub">
+    <div class="l" aria-hidden="true">ADMIT ONE<span>Nº 0001</span></div>
+    <div class="r"><a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a><p class="sub">Free on iPhone · Opens December 12</p></div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="s1">
+  <div class="wrap">
+    <h2 class="opener" id="s1">Right copy. Fair price. Plays on yours.</h2>
+    <div class="two">
+      <div class="copy">
+        <h2>Know the edition before you buy it</h2>
+        <p>Point your iPhone at the barcode on any disc, in a store or at home. Fidelio finds that exact release: the label, the format, the extras, and every other edition of the film beside it.</p>
+        <p>It shows today's price at the stores you follow, and says plainly whether the disc will play on the player you own, or what it needs.</p>
+      </div>
+      <div><!-- SCREENSHOT SLOT 1: scan sheet from build 104 -->
+        <div class="phone" role="img" aria-label="The scan sheet, with sample edition and price">
+          <div class="sh"><div class="mat"><i></i></div><div><span class="t" style="font-size:1.25rem;line-height:1.15">Night of the Hunter</span><span class="m">Sample Label · 4K · 2026</span></div></div>
+          <div class="row"><span>The price</span><span>$29.99, lowest today</span></div>
+          <div class="row"><span>Plays on</span><span class="ok">Your PS5</span></div>
+          <div class="btns"><span>Add to Library</span><span>Add to Wishlist</span></div>
+        </div>
+        <p class="sample">Sample edition and price.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band p" aria-labelledby="s2">
+  <div class="wrap">
+    <h2 class="opener" id="s2">Your shelf, your order</h2>
+    <div class="two flip">
+      <div class="copy">
+        <h2>The shelf as you keep it</h2>
+        <p>Every disc you own, edition by edition, with its own Shelf Number. Sort by label, director, title or spine number, and Fidelio keeps it that way.</p>
+        <p>Log what you watched and on which disc. Keep a wishlist of the exact editions you want, and hear when they open for pre-order.</p>
+      </div>
+      <div><!-- SCREENSHOT SLOT 2: Library from build 104 -->
+        <div class="shelf" role="img" aria-label="A Library, with sample discs">
+          <div><span class="no">Nº 0327</span><span><span class="t">Basket Case</span><span class="m">Arrow Video · 4K</span></span></div>
+          <div><span class="no">Nº 0328</span><span><span class="t">Freeway</span><span class="m">Vinegar Syndrome · 4K + Blu-ray</span></span></div>
+          <div><span class="no">Nº 0329</span><span><span class="t">American Gigolo</span><span class="m">Arrow Video · 4K</span></span></div>
+          <div><span class="no">Nº 0330</span><span><span class="t">The House on Sorority Row</span><span class="m">MVD Visual · Blu-ray</span></span></div>
+        </div>
+        <p class="sample">Sample shelf.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="s3">
+  <div class="wrap">
+    <h2 class="opener" id="s3">The Lobby and Film Societies</h2>
+    <div class="two">
+      <div class="copy">
+        <h2>Nobody keeps a shelf alone</h2>
+        <p>Post your stack and your shelves in the Lobby, with a note on an edition or a short video. Start a Film Society with friends, plan a showing at home, count the seats and settle whose disc it is.</p>
+        <p>Lend a disc to someone in your society, and Fidelio keeps track of who has it.</p>
+      </div>
+      <div><!-- SCREENSHOT SLOT 3: a Film Society showing from build 104 -->
+        <div class="show" role="img" aria-label="A showing, sample">
+          <div class="a"><div class="kick">Saturday, 8 p.m.</div><div class="t" style="font-size:1.25rem">Vertigo</div><span class="m">Your disc · Snacks: three of six claimed</span></div>
+          <div class="b">SEATS<span>4/6</span></div>
+        </div>
+        <p class="sample">Sample showing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band p" aria-labelledby="s4">
+  <div class="wrap house">
+    <h2 class="opener" id="s4">Fidelio House</h2>
+    <h2>A seat in the house</h2>
+    <p>Your collection is free. Membership is for people who want more from it:</p>
+    <!-- PERKS: must match the submitted build (House Manager to confirm for 104) -->
+    <ul>
+      <li>A Founding Member stub beside your name, with your member number</li>
+      <li>Film stills on your Lobby Cards</li>
+      <li>Shelf reads: show Fidelio a photo of your shelves</li>
+      <li>A daily round-up of price drops, sales and pre-orders</li>
+      <li>Instant alerts when an edition on your wishlist drops in price</li>
+    </ul>
+    <p class="price">$14.99 a year for Founding Members who join by March 31, 2027, kept for as long as it renews; $19.99 a year after that. One membership per household, with a 14-day free trial.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="s5">
+  <div class="wrap">
+    <h2 class="opener" id="s5">Fidelio News</h2>
+    <ul class="news" id="news">
+      <li><span class="d">Disc announcements, edition by edition</span><a href="/news/">Read the latest on Fidelio News</a></li>
+    </ul>
+    <p class="more"><a href="/news/">All news</a></p>
+  </div>
+</section>
+
+<section class="end wrap" aria-label="Get Fidelio">
+  <p class="big">Your collection is free.</p>
+  <a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a>
+  <p class="sub">iPhone · Opens December 12</p>
+</section>
+</main>
+
+<footer class="wrap">
+  <nav aria-label="Site"><a href="/news/">News</a><a href="/picks/">Picks</a><a href="/about.html">About</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/terms">Terms</a><a href="/buying-links">Buying links</a></nav>
+  <span>© 2026 Fidelio Cinema LLC</span>
+</footer>
+
+<script>
+{
+  const BUY_TEXT = 'Pre-order on the App Store';
+  for (const a of document.querySelectorAll('.js-buy')) a.textContent = BUY_TEXT;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fmt = d => { const [y,m,dd] = String(d).split('-').map(Number); return new Date(y, m-1, dd).toLocaleDateString('en-US',{month:'long',day:'numeric'}); };
+  fetch('/news/items.json').then(r => r.ok ? r.json() : []).then(items => {
+    const top = (Array.isArray(items) ? items : []).filter(i => i && i.headline).sort((a,b) => String(b.date).localeCompare(String(a.date))).slice(0,3);
+    if (!top.length) return;
+    document.getElementById('news').innerHTML = top.map(i =>
+      `<li><span class="d">${esc(fmt(i.date))}${i.label ? ' · ' + esc(i.label) : ''}</span><a href="/news/">${esc(i.headline)}</a></li>`).join('');
+  }).catch(() => {});
+}
+</script>
 </body></html>
