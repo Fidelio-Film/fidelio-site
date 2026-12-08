@@ -28,9 +28,8 @@
   const plural = (n, one, many) => `${num(n)} ${n === 1 ? one : many}`;
 
   /* ---- sections: each returns { reading, body } or null when its data has not begun ---- */
-  const quiet = () => `<p class="quiet">${EMPTY}.</p>`;
   function section(title, built) {
-    return `<section><h2 class="opener">${esc(title)}</h2>${built ? `<p class="reading">${built.reading}</p>${built.body}` : `<p class="reading">Nothing to read yet.</p>${quiet()}`}</section>`;
+    return `<section><h2 class="opener">${esc(title)}</h2>${built ? `<p class="reading">${built.reading}</p>${built.body}` : `<p class="reading quiet-reading">${EMPTY}.</p>`}</section>`;
   }
 
   function thisWeek(d) {
