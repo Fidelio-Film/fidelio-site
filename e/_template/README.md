@@ -4,7 +4,7 @@ For the Data Steward's job (issue #1021 D, Nick's answers of Tue 1 Dec 2026, `do
 
 - **Template:** `edition.template.html`, Mustache-style (`{{name}}` escapes HTML; `{{#x}}…{{/x}}` shows a section when `x` is present and non-empty, and walks a list; `{{^x}}…{{/x}}` shows when it is not). The data's shape is `example.json` (made up).
 - **Styles:** the site's `/assets/edition.css` (unchanged) plus `prices.css` here, for the price rows and the "Open in Fidelio" button. Fidelio's colors and type only; no JavaScript, no framework.
-- **`noindex` on every page** (`<meta name="robots" content="noindex">`; `robots.txt` also disallows `/e/`). A page exists only when a member shares that edition.
+- **`noindex` on every page** (`<meta name="robots" content="noindex">`; robots.txt does NOT disallow `/e/`, so link-preview crawlers can read the page: Nick, order 2049). A page exists only when a member shares that edition.
 - **Cover shown** (`cover.jpg` beside the page, with its credit line when there is one); with none, the typographic plate.
 - **Every price with the time it was last checked, never dropped when stale:** one row per store (`store`, `amount`, `checked` as text such as "Dec 1, 9:10 a.m. PT"). A store links out only with its `buy_url` from the read layer (default-deny, as in the app), `rel="sponsored noopener"`, and then the commission line shows once (`has_links`).
 - **No member data anywhere:** no shelves, owner counts, Second Run listings or names.
