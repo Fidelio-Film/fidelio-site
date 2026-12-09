@@ -1,0 +1,8 @@
+{
+  "_comment": "The data one film page is rendered from (film.template.html). Made up. Every key but tmdb_id and title may be left out: no poster gives the plain typographic plate, no year gives no year line, no app_store_url gives no App Store button.",
+  "tmdb_id": 123456,
+  "title": "A Made-up Film",
+  "year": 1984,
+  "poster": { "url": "https://xtnxvgpbqhzgldrjvvcj.supabase.co/storage/v1/object/public/film-stills/posters/example.jpg", "width": 500, "height": 750 },
+  "app_store_url": null
+}

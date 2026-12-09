@@ -10,7 +10,8 @@
           { "/": "/join/", "comment": "The same, with a trailing slash" },
           { "/": "/society", "comment": "Film Society invitations: fidelio.film/society#<code>" },
           { "/": "/society/", "comment": "The same, with a trailing slash" },
-          { "/": "/tiktok/*", "comment": "TikTok Share Kit redirect" }
+          { "/": "/tiktok/*", "comment": "TikTok Share Kit redirect" },
+          { "/": "/f/*", "comment": "Film pages: fidelio.film/f/<TMDB movie id> opens the app at that film (order 2018; the app's handling is a later Build order)" }
         ]
       }
     ]
