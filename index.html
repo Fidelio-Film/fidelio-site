@@ -30,7 +30,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--text)
 img{display:block;max-width:100%;height:auto}
 p{margin:0 0 16px}
 .wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
-.opener{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.14em;text-align:center;font-size:clamp(1.05rem,2.2vw,1.35rem);line-height:1.3;margin:0 0 40px;text-wrap:balance}
+.opener{font-family:var(--disp);font-weight:400;text-align:center;font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.15;letter-spacing:-.005em;margin:0 0 40px;text-wrap:balance}
 .buy{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;font:600 16px/1 var(--ui);text-decoration:none;padding:16px 24px;min-height:48px;transition:background-color .15s ease}
 .buy:hover{background:#8e1a1f}
 .sub{font:400 14px/1.4 var(--ui);color:var(--grey);margin:12px 0 0}
@@ -46,14 +46,19 @@ a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
 .nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
 @media(max-width:600px){.nav{flex-direction:column}.nav ul{justify-content:center}}
 
-.hero{text-align:center;padding:clamp(40px,8vw,96px) 16px clamp(48px,8vw,96px)}
+.hero{text-align:center;padding:clamp(40px,7vw,80px) 16px clamp(40px,6vw,64px)}
 .hero h1{margin:0}
 .hero h1 img{width:min(560px,80vw);margin:0 auto}
 .tag{font-style:italic;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.2;margin:20px 0 0}
 .stub{display:inline-grid;grid-template-columns:auto auto;margin-top:40px;border:1px solid var(--ink);text-align:left;background:var(--mat)}
 .stub .l{padding:16px 24px;border-right:2px dashed var(--hair);font:600 12px/1.5 var(--ui);letter-spacing:.12em;color:var(--navy);display:grid;place-content:center;text-align:center}
 .stub .l span{display:block;font:400 20px/1.3 var(--disp);letter-spacing:.06em;color:var(--ink);margin-top:4px}
-.stub .r{padding:16px}
+.stub .r{padding:16px 24px}
+.stub .soon{font-size:clamp(1.4rem,3vw,1.75rem)}
+.stub .sub a{color:var(--grey)}
+.shelfband{margin:0;background:var(--ink)}
+.shelfband img{width:100%;height:clamp(240px,30vw,460px);object-fit:cover;object-position:50% 45%}
+.shelfband figcaption{font:400 13px/1.4 var(--ui);color:var(--grey);background:var(--paper);text-align:right;padding:8px max(5vw,16px) 0}
 @media(max-width:600px){.stub{grid-template-columns:1fr}.stub .l{border-right:0;border-bottom:2px dashed var(--hair)}}
 
 .band{padding-block:clamp(48px,7vw,96px)}
@@ -62,7 +67,7 @@ a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
 .wide .copy{font-size:1.15rem;line-height:1.55}
 .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
 .pair>div{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
-.pair .opener{margin-bottom:24px;align-self:end}
+.pair .opener{font-size:clamp(1.7rem,2.8vw,2.25rem);margin-bottom:24px;align-self:end}
 .pair .copy{max-width:30rem;margin:0 auto 32px}
 @media(max-width:760px){.wide,.pair{grid-template-columns:1fr}.pair>div{grid-row:auto;grid-template-rows:none}.pair>div+div{margin-top:24px}}
 
@@ -85,9 +90,12 @@ a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
 .show .b span{display:block;font:400 28px/1 var(--disp);color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
 .kick{font:600 12px var(--ui);color:var(--navy);margin-bottom:8px}
 
-.house{max-width:32rem;margin:0 auto}
-.house ul{padding-left:20px;margin:0 0 24px}
-.house li{margin-bottom:8px}
+.house{max-width:52rem;margin:0 auto}
+.house .lede{text-align:center;max-width:32rem;margin:0 auto 32px}
+.perks{list-style:none;padding:0;margin:0 0 32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;border-bottom:1px solid var(--hair)}
+.perks li{border-top:1px solid var(--hair);padding:12px 0;line-height:1.45}
+.house .price{text-align:center;max-width:36rem;margin:0 auto}
+@media(max-width:760px){.perks{grid-template-columns:1fr}}
 .house .price{font:400 15px/1.5 var(--ui);color:var(--grey);margin:0}
 
 .news{list-style:none;padding:0;margin:0 auto;max-width:56rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
@@ -101,8 +109,10 @@ a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
 .end{text-align:center;padding-block:clamp(64px,8vw,96px)}
 .soon{font:400 clamp(1.4rem,3vw,1.9rem)/1.2 var(--disp);margin:0}
 .soon-link{font:400 15px/1.4 var(--ui)}
-.end .big{font:400 clamp(1.6rem,3.4vw,2.4rem)/1.2 var(--disp);margin:0 0 24px}
-footer{border-top:1px solid var(--ink);padding-block:20px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:400 14px var(--ui);color:var(--grey)}
+.end .big{font:400 clamp(1.9rem,3.6vw,2.75rem)/1.15 var(--disp);margin:0}
+.end .stub{margin-top:32px}
+footer{position:relative;padding-block:20px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:400 14px var(--ui);color:var(--grey)}
+footer::before{content:"";position:absolute;top:0;left:max(5vw,16px);right:max(5vw,16px);border-top:1px solid var(--ink)}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
 footer a{color:var(--grey)}
 </style>
@@ -119,9 +129,14 @@ footer a{color:var(--grey)}
   <div class="stub">
     <div class="l" aria-hidden="true">ADMIT ONE<span>Nº 0001</span></div>
     <div class="r"><!-- Before the App Store page is live: "Opening night". When Apple approves, restore: <a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a><p class="sub">Free on iPhone</p> -->
-      <p class="soon">Opening night</p><p class="sub">Free on iPhone · December · <a class="soon-link" href="/news/">Read the disc news</a></p></div>
+      <p class="soon">Opening night</p><p class="sub">Free on iPhone, opening in December</p><p class="sub"><a href="/news/">Read the disc news</a></p></div>
   </div>
 </section>
+
+<figure class="shelfband">
+  <img src="/assets/shelf-2400.jpg" srcset="/assets/shelf-1200.jpg 1200w, assets/shelf-2400.jpg 2400w" sizes="100vw" width="2400" height="900" alt="4K and Blu-ray spines on a home shelf: The Dark Knight Trilogy, The Truman Show, Oppenheimer, The Big Lebowski, Lawrence of Arabia, Chinatown and the Bourne films" fetchpriority="high">
+  <figcaption>From the founder&rsquo;s shelf</figcaption>
+</figure>
 
 <section class="band" aria-labelledby="s1">
   <div class="wrap">
@@ -154,10 +169,10 @@ footer a{color:var(--grey)}
       </div>
       <figure style="margin:0"><!-- SCREENSHOT SLOT 2: Library from build 104 -->
         <div class="shelf" role="img" aria-label="A Library, with sample discs">
-          <div><span class="no">Nº 0327</span><span><span class="t">Basket Case</span><span class="m">Arrow Video · 4K</span></span></div>
-          <div><span class="no">Nº 0328</span><span><span class="t">Freeway</span><span class="m">Vinegar Syndrome · 4K + Blu-ray</span></span></div>
-          <div><span class="no">Nº 0329</span><span><span class="t">American Gigolo</span><span class="m">Arrow Video · 4K</span></span></div>
-          <div><span class="no">Nº 0330</span><span><span class="t">The House on Sorority Row</span><span class="m">MVD Visual · Blu-ray</span></span></div>
+          <div><span class="no">No. 0327</span><span><span class="t">Basket Case</span><span class="m">Arrow Video · 4K</span></span></div>
+          <div><span class="no">No. 0328</span><span><span class="t">Freeway</span><span class="m">Vinegar Syndrome · 4K + Blu-ray</span></span></div>
+          <div><span class="no">No. 0329</span><span><span class="t">American Gigolo</span><span class="m">Arrow Video · 4K</span></span></div>
+          <div><span class="no">No. 0330</span><span><span class="t">The House on Sorority Row</span><span class="m">MVD Visual · Blu-ray</span></span></div>
         </div>
         <figcaption class="cap">Sample shelf</figcaption>
       </figure>
@@ -183,9 +198,9 @@ footer a{color:var(--grey)}
   <div class="wrap">
     <h2 class="opener" id="s4">Fidelio House</h2>
     <div class="house">
-      <p>Your collection is free. Membership gives you a seat in the house:</p>
+      <p class="lede">Your collection is free. Membership gives you a seat in the house.</p>
       <!-- PERKS: names follow claude/fidelio-names.md (House Manager). Today's names until the 2 PM OTA is confirmed merged. -->
-      <ul>
+      <ul class="perks">
         <li>A Founding Member stub beside your name, with your member number</li>
         <li>Film stills on your Lobby Cards</li>
         <li>Shelf reads: show Fidelio a photo of your shelves</li>
@@ -211,9 +226,11 @@ footer a{color:var(--grey)}
 
 <section class="end wrap" aria-label="Get Fidelio">
   <p class="big">Your collection is free.</p>
-  <!-- When Apple approves, restore: <a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a><p class="sub">iPhone</p> -->
-  <p class="soon">Opening night · December</p>
-  <p class="sub">Free on iPhone</p>
+  <div class="stub">
+    <div class="l" aria-hidden="true">ADMIT ONE<span>Nº 0001</span></div>
+    <div class="r"><!-- When Apple approves, restore: <a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a><p class="sub">Free on iPhone</p> -->
+      <p class="soon">Opening night</p><p class="sub">Free on iPhone, opening in December</p></div>
+  </div>
 </section>
 </main>
 
