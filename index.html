@@ -7,11 +7,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6825584908">
 <title>Fidelio · For the shelf, not the stream.</title>
-<meta name="description" content="Fidelio is an iPhone app for people who keep films on disc. Scan a barcode to see the exact edition, today's price and whether it plays on yours. Free on the App Store.">
+<meta name="description" content="Fidelio is an iPhone app for people who keep films on disc. Scan a barcode to see the exact edition, today's price and whether it plays on yours. Opening on the App Store in December.">
 <link rel="canonical" href="https://fidelio.film/">
 <meta property="og:site_name" content="Fidelio"><meta property="og:type" content="website">
 <meta property="og:title" content="Fidelio · For the shelf, not the stream.">
-<meta property="og:description" content="An iPhone app for people who keep films on disc. Free on the App Store.">
+<meta property="og:description" content="An iPhone app for people who keep films on disc. Opening on the App Store in December.">
 <meta property="og:url" content="https://fidelio.film/"><meta property="og:image" content="https://fidelio.film/assets/link-preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/fidelio-app-icon.svg" type="image/svg+xml">
@@ -99,6 +99,8 @@ a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
 @media(max-width:760px){.news{grid-template-columns:1fr}}
 
 .end{text-align:center;padding-block:clamp(64px,8vw,96px)}
+.soon{font:400 clamp(1.4rem,3vw,1.9rem)/1.2 var(--disp);margin:0}
+.soon-link{font:400 15px/1.4 var(--ui)}
 .end .big{font:400 clamp(1.6rem,3.4vw,2.4rem)/1.2 var(--disp);margin:0 0 24px}
 footer{border-top:1px solid var(--ink);padding-block:20px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:400 14px var(--ui);color:var(--grey)}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
@@ -116,7 +118,8 @@ footer a{color:var(--grey)}
   <p class="tag">For the shelf, not the stream.</p>
   <div class="stub">
     <div class="l" aria-hidden="true">ADMIT ONE<span>Nº 0001</span></div>
-    <div class="r"><a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a><p class="sub">Free on iPhone · Opens December 12</p></div>
+    <div class="r"><!-- Before the App Store page is live: "Opening night". When Apple approves, restore: <a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a><p class="sub">Free on iPhone</p> -->
+      <p class="soon">Opening night</p><p class="sub">Free on iPhone · December · <a class="soon-link" href="/news/">Read the disc news</a></p></div>
   </div>
 </section>
 
@@ -147,7 +150,7 @@ footer a{color:var(--grey)}
       <h2 class="opener" id="s2">Your shelf, your order</h2>
       <div class="copy">
         <p>Every disc you own, edition by edition, with its own Shelf Number. Sort by label, director, title or spine number, and Fidelio keeps it that way.</p>
-        <p>Log what you watched and on which disc. Keep a wishlist of the exact editions you want, and hear when they open for pre-order.</p>
+        <p>Mark what you watched and on which disc, write Liner Notes on your copies, and gather films into Programmes to share. Keep a wishlist of the exact editions you want, and hear when they open for pre-order.</p>
       </div>
       <figure style="margin:0"><!-- SCREENSHOT SLOT 2: Library from build 104 -->
         <div class="shelf" role="img" aria-label="A Library, with sample discs">
@@ -181,13 +184,15 @@ footer a{color:var(--grey)}
     <h2 class="opener" id="s4">Fidelio House</h2>
     <div class="house">
       <p>Your collection is free. Membership gives you a seat in the house:</p>
-      <!-- PERKS: must match the submitted build (House Manager to confirm for 104) -->
+      <!-- PERKS: names follow claude/fidelio-names.md (House Manager). Today's names until the 2 PM OTA is confirmed merged. -->
       <ul>
         <li>A Founding Member stub beside your name, with your member number</li>
         <li>Film stills on your Lobby Cards</li>
         <li>Shelf reads: show Fidelio a photo of your shelves</li>
         <li>A daily round-up of price drops, sales and pre-orders</li>
         <li>Instant alerts when an edition on your wishlist drops in price</li>
+        <li>What your shelf is worth, from current eBay asking prices, not sales</li>
+        <li>Your Library on the shelf, in Shelf view</li>
       </ul>
       <p class="price">$14.99 a year for Founding Members who join by March 31, 2027, kept for as long as it renews; $19.99 a year after that. One membership per household, with a 14-day free trial.</p>
     </div>
@@ -196,9 +201,9 @@ footer a{color:var(--grey)}
 
 <section class="band p" aria-labelledby="s5">
   <div class="wrap">
-    <h2 class="opener" id="s5">Fidelio News</h2>
+    <h2 class="opener" id="s5">Today</h2>
     <ul class="news" id="news">
-      <li><span class="d">Disc announcements, edition by edition</span><a href="/news/">Read the latest on Fidelio News</a></li>
+      <li><span class="d">Disc announcements, edition by edition</span><a href="/news/">Read the latest news</a></li>
     </ul>
     <p class="more"><a href="/news/">All news</a></p>
   </div>
@@ -206,8 +211,9 @@ footer a{color:var(--grey)}
 
 <section class="end wrap" aria-label="Get Fidelio">
   <p class="big">Your collection is free.</p>
-  <a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a>
-  <p class="sub">iPhone · Opens December 12</p>
+  <!-- When Apple approves, restore: <a class="buy js-buy" href="https://apps.apple.com/app/id6825584908">Pre-order on the App Store</a><p class="sub">iPhone</p> -->
+  <p class="soon">Opening night · December</p>
+  <p class="sub">Free on iPhone</p>
 </section>
 </main>
 
