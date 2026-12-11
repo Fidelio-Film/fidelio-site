@@ -7,6 +7,8 @@ name: News items refresh
 on:
   schedule:
     - cron: "30 17 * * *"      # 09:30 Pacific in winter (10:30 in summer); the catalog's file is made at 08:00
+    - cron: "30 20 * * *"      # backups (order 2154): GitHub runs a schedule hours late or skips it (9 and 10 Dec); a run with nothing changed does nothing, so two more tries a day cost nothing
+    - cron: "30 1 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
