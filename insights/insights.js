@@ -5,7 +5,7 @@
   'use strict';
   const SUPABASE_URL = 'https://xtnxvgpbqhzgldrjvvcj.supabase.co';
   const PUBLISHABLE_KEY = 'sb_publishable_PYWU8QQ2-URNjayCOcmeRQ_4cMUpa7G';
-  const APPLE_SERVICES_ID = ''; // Nick's Services ID (steps on issue #1193). Empty until it exists.
+  const APPLE_SERVICES_ID = 'film.fidelio.insights'; // Nick's Apple Services ID (fidelio-app #1193). Not a secret; Supabase's Apple Client IDs include it.
   const EMPTY = 'Begins with build 104';
 
   const $main = document.getElementById('main');
@@ -197,8 +197,10 @@
   async function signInWithApple() {
     try {
       await new Promise((ok, no) => { if (window.AppleID) return ok(); const s = document.createElement('script'); s.src = 'https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js'; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+      // Apple puts the nonce it is given into the id_token as is. Supabase wants the raw nonce in the request and the SHA-256 (hex) in the token, so Apple gets the hash.
       const nonce = crypto.randomUUID();
-      window.AppleID.auth.init({ clientId: APPLE_SERVICES_ID, scope: '', redirectURI: `${location.origin}/insights/`, state: 'insights', nonce, usePopup: true });
+      const hashed = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(nonce)))).map((b) => b.toString(16).padStart(2, '0')).join('');
+      window.AppleID.auth.init({ clientId: APPLE_SERVICES_ID, scope: '', redirectURI: `${location.origin}/insights/`, state: 'insights', nonce: hashed, usePopup: true });
       const res = await window.AppleID.auth.signIn();
       const r = await fetch(`${SUPABASE_URL}/auth/v1/token?grant_type=id_token`, { method: 'POST', headers: { apikey: PUBLISHABLE_KEY, 'content-type': 'application/json' }, body: JSON.stringify({ provider: 'apple', id_token: res.authorization.id_token, nonce }) });
       if (!r.ok) throw new Error('auth');
