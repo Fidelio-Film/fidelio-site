@@ -139,6 +139,7 @@ section.empty .opener{color:var(--grey)}
 .picks th{font-family:var(--label);font-weight:500;font-size:11px;color:var(--grey);text-align:right;padding:2px 8px;white-space:nowrap}
 .picks th.row{text-align:left;width:11.5rem;min-width:11.5rem;font-family:var(--text);font-style:italic;font-weight:400;font-size:.92rem;line-height:1.3;color:var(--navy);white-space:normal;padding:9px 12px 9px 0}
 .picks thead th.row{padding:2px 12px 6px 0}
+.picks th.row{position:sticky;left:0;background:var(--paper)}
 .picks td{font-family:var(--label);font-size:13px;text-align:right;padding:9px 8px;min-width:48px}
 .picks td.tot{font-weight:600}
 .picks tbody tr{border-top:1px solid var(--hair)}
