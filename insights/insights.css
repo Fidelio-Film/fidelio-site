@@ -129,3 +129,7 @@ details table{margin:12px auto 0;font-size:.88rem}
 .figures .spark{margin:10px auto 0}
 .listing .spark{align-self:center}
 .sayings h3{margin-top:26px}
+
+/* A section with nothing to read yet is a quiet line of the programme, not a full section: less space, so empty does not weigh as much as figures. */
+section.empty{margin-bottom:26px}
+section.empty .opener{color:var(--grey)}

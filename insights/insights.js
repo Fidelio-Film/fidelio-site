@@ -61,7 +61,7 @@
   const delta = (f) => {
     if (!f || !isNum(f.prev)) return { text: '', dir: 0 };
     const d = f.now - f.prev;
-    if (d === 0) return { text: `level ${f.unit}`, dir: 0 };
+    if (d === 0) return { text: f.unit.startsWith('since') ? `unchanged ${f.unit}` : 'the same as last week', dir: 0 };
     return { text: `${d > 0 ? 'up' : 'down'} ${num(Math.abs(d))} ${f.unit}`, dir: d > 0 ? 1 : -1 };
   };
   const nounOf = (m, n) => (n === 1 ? METRICS[m].one : METRICS[m].many);
@@ -81,7 +81,7 @@
 
   /* ---- sections: each returns { reading, body } or null when its data has not begun ---- */
   function section(title, built) {
-    return `<section><h2 class="opener">${esc(title)}</h2>${built ? `<p class="reading">${built.reading}</p>${built.body}` : `<p class="reading quiet-reading">${EMPTY}.</p>`}</section>`;
+    return `<section${built ? '' : ' class="empty"'}><h2 class="opener">${esc(title)}</h2>${built ? `<p class="reading">${built.reading}</p>${built.body}` : `<p class="reading quiet-reading">${EMPTY}.</p>`}</section>`;
   }
 
   function thisWeek(F) {
@@ -89,22 +89,22 @@
     if (!keys.some((k) => F[k])) return null;
     const cells = keys.map((k) => {
       const f = F[k], label = METRICS[k].label;
-      if (!f) return `<li><span class="n">&ndash;</span><span class="l">${esc(label)}</span><span class="d">${EMPTY}</span></li>`;
+      if (!f) return `<li><span class="n">&ndash;</span><span class="l">${esc(label)}</span><span class="d">&nbsp;</span></li>`;
       const c = delta(f);
       return `<li><span class="n">${num(f.now)}</span><span class="l">${esc(label)}</span><span class="d ${c.dir > 0 ? 'good' : ''}">${esc(c.text) || '&nbsp;'}</span>${spark(f.series, label)}</li>`;
     });
     const lead = keys.find((k) => F[k]);
-    return { reading: `${esc(phrase(lead, F[lead]))}.`, body: `<ul class="figures">${cells.join('')}</ul>` };
+    return { reading: `${esc(phrase(lead, F[lead]))}.`, body: `<ul class="figures">${cells.join('')}</ul>${keys.some((k) => !F[k]) ? `<p class="note">A dash begins when members open build 107.</p>` : ''}` };
   }
 
   function listing(F, keys) {
     const rows = keys.map((k) => {
       const f = F[k], label = METRICS[k].label;
-      if (!f) return `<li><span class="name">${esc(label)}</span><span class="lead"></span><span class="nodata">${EMPTY}</span></li>`;
+      if (!f) return `<li><span class="name">${esc(label)}</span><span class="lead"></span><span class="nodata">&ndash;</span></li>`;
       const c = delta(f);
       return `<li><span class="name">${esc(label)}${c.text ? `<span class="sub ${c.dir > 0 ? 'good' : ''}">${esc(c.text)}</span>` : ''}</span><span class="lead"></span>${spark(f.series, label)}<span class="fig">${num(f.now)}</span></li>`;
     });
-    return `<ul class="listing">${rows.join('')}</ul>`;
+    return `<ul class="listing">${rows.join('')}</ul>${keys.some((k) => !F[k]) ? `<p class="note">A dash begins when members open build 107.</p>` : ''}`;
   }
 
   function whatTheyUse(F) {
@@ -117,7 +117,7 @@
   function doTheyPay(F) {
     const f = F.house_memberships_live;
     if (!f) return null;
-    return { reading: `${esc(phrase('house_memberships_live', f))}.`, body: listing(F, ['house_memberships_live']) + '<p class="note">Trials and renewals will be added here when the function reports them.</p>' };
+    return { reading: `${esc(phrase('house_memberships_live', f))}.`, body: listing(F, ['house_memberships_live']) + '<p class="note">Free days and renewals will be added here.</p>' };
   }
 
   /* What they're saying: the counts from the rows; the themes and the latest messages when the function sends them (order 2171). */
