@@ -1,0 +1,44 @@
+# fidelio.film/news: the daily refresh of news/items.json (orders 1954 and 1961; Nick, 8 Dec 2026: "merge the daily news PRs automatically").
+# No AI, no secret: it fetches the public file the catalog's daily job uploads, checks it (.github/scripts/refresh_news_items.py: 20 to 80 items, exactly the
+# seven keys, newest first, https sources, no price), and when news/items.json changed opens a pull request that touches ONLY that file and merges it.
+# A file that fails its checks writes nothing and fails the run (GitHub emails the owner). Needs, once: Settings > Actions > General > "Allow GitHub Actions
+# to create and approve pull requests" ON.
+name: News items refresh
+on:
+  schedule:
+    - cron: "30 17 * * *"      # 09:30 Pacific in winter (10:30 in summer); the catalog's file is made at 08:00
+    - cron: "30 20 * * *"      # backups (order 2154): GitHub runs a schedule hours late or skips it (9 and 10 Dec); a run with nothing changed does nothing, so two more tries a day cost nothing
+    - cron: "30 1 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: news-items-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch, check and write news/items.json
+        run: python3 .github/scripts/refresh_news_items.py
+      - name: Open the pull request and merge it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          if [ -z "$(git status --porcelain)" ]; then echo "news/items.json is unchanged: nothing to do"; exit 0; fi
+          changed="$(git status --porcelain | awk '{print $2}')"
+          if [ "$changed" != "news/items.json" ]; then echo "unexpected changes: $changed"; exit 1; fi
+          branch="news/items-refresh-$(date -u +%Y%m%d-%H%M)"
+          git config user.name "fidelio-news-refresh"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add news/items.json
+          git commit -m "News: items.json refresh (automatic)"
+          git push origin "$branch"
+          n="$(python3 -c "import json;d=json.load(open('news/items.json'));print(len(d), d[0]['date'], d[-1]['date'])")"
+          body="$(printf 'What this does: refreshes the News page list (fidelio.film/news and the home strip) from the catalog: %s (items, newest day, oldest day). It changes news/items.json only; the file passed its checks (20 to 80 items, seven keys, newest first, https sources, no price). Merged automatically on Nick'"'"'s word of 8 Dec 2026.' "$n")"
+          gh pr create --base main --head "$branch" --title "News: items.json refresh (automatic)" --body "$body"
+          gh pr merge "$branch" --squash --delete-branch
