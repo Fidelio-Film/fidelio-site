@@ -121,3 +121,11 @@ details table{margin:12px auto 0;font-size:.88rem}
 .colophon p{margin:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.signin{display:none}}
+
+/* Trend lines (order 2170): one ink line per number, drawn from 3 days on. */
+.spark{display:block;flex:none;overflow:visible}
+.spark polyline{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.spark circle{fill:var(--ink)}
+.figures .spark{margin:10px auto 0}
+.listing .spark{align-self:center}
+.sayings h3{margin-top:26px}
