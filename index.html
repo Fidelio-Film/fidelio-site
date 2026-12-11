@@ -67,7 +67,7 @@ h2{font:400 clamp(2rem,3.8vw,2.9rem)/1.12 var(--disp);letter-spacing:-.005em;mar
 
 /* Two section shapes: text then pictures, and pictures then text */
 .split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,6vw,96px);align-items:center}
-.split.rev{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.split.rev{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}
 .split.rev .pics{order:-1}
 @media(max-width:820px){.split,.split.rev{grid-template-columns:1fr}.split.rev .pics{order:0}}
 
@@ -149,14 +149,10 @@ footer a{color:var(--grey)}
       <p>Share your shelf in the Lobby: Lobby Cards, Liner Notes, your latest acquisitions, the stacks you&rsquo;ve built by director or theme, and photos of your shelves and setups.</p>
       <p>Start a Film Society with your friends, post a showing with the seats you have, and keep the photos from the night. Lend a disc to someone in your society, and Fidelio keeps track of who has it.</p>
     </div>
-    <div class="pics">
+    <div class="pics one">
       <figure class="mat">
-        <img src="/assets/app/criterion-crew-480.jpg" srcset="/assets/app/criterion-crew-480.jpg 480w, /assets/app/criterion-crew-960.jpg 960w" sizes="(max-width:820px) 45vw, 280px" width="480" height="1043" loading="lazy" alt="The Criterion Crew's Film Society page in Fidelio: six friends, Messages, Invite by link, Showings and Photos">
+        <img src="/assets/app/criterion-crew-480.jpg" srcset="/assets/app/criterion-crew-480.jpg 480w, /assets/app/criterion-crew-960.jpg 960w" sizes="(max-width:820px) 70vw, 340px" width="480" height="1043" loading="lazy" alt="The Criterion Crew's Film Society page in Fidelio: six friends, Messages, Invite by link, Showings and Photos">
         <figcaption>The Criterion Crew, a Film Society of six friends</figcaption>
-      </figure>
-      <figure class="mat">
-        <video class="loop" src="/assets/app/lobby-loop.mp4" poster="/assets/app/lobby-loop-poster.jpg" width="480" height="1040" muted loop playsinline preload="metadata" aria-label="The Lobby and a Film Society in Fidelio"></video>
-        <figcaption>The Lobby, and a society&rsquo;s page</figcaption>
       </figure>
     </div>
   </div>
@@ -189,7 +185,7 @@ footer a{color:var(--grey)}
           <figcaption>Become a Founding Member</figcaption>
         </figure>
         <figure class="mat">
-          <video class="loop" src="/assets/app/box-office-loop.mp4" poster="/assets/app/box-office-loop-poster.jpg" width="480" height="1040" muted loop playsinline preload="metadata" aria-label="The Box Office in Fidelio, on a test shelf"></video>
+          <video class="loop" src="/assets/app/box-office-loop.mp4" poster="/assets/app/box-office-loop-poster.jpg" width="886" height="1916" muted loop playsinline preload="metadata" aria-label="The Box Office in Fidelio, on a test shelf"></video>
           <figcaption>The Box Office on a test shelf, from asking prices, not sales</figcaption>
         </figure>
       </div>
