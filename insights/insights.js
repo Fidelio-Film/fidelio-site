@@ -80,8 +80,8 @@
   }
 
   /* ---- sections: each returns { reading, body } or null when its data has not begun ---- */
-  function section(title, built) {
-    return `<section${built ? '' : ' class="empty"'}><h2 class="opener">${esc(title)}</h2>${built ? `<p class="reading">${built.reading}</p>${built.body}` : `<p class="reading quiet-reading">${EMPTY}.</p>`}</section>`;
+  function section(title, built, empty = `${EMPTY}.`) {
+    return `<section${built ? '' : ' class="empty"'}><h2 class="opener">${esc(title)}</h2>${built ? `<p class="reading">${built.reading}</p>${built.body}` : `<p class="reading quiet-reading">${empty}</p>`}</section>`;
   }
 
   function thisWeek(F) {
@@ -114,6 +114,48 @@
     return { reading: `${esc(phrase(lead, F[lead]))}.`, body: listing(F, keys) };
   }
 
+  /* Tutorial picks (order 2200): which path a member chose on the first-run picker, or skipped it. Totals only, one count a day per path in app.insights_daily
+     (the phone sends one word, no member and no install number is kept beside it). Not in METRICS: a day's count is not a running total, so the page reads these rows
+     itself. A path's row is the words the member read on the card; the page shows the days from the first day any pick was counted, never the days before it. */
+  const PICKS = [
+    { metric: 'tutorial_cinephile', label: 'I log every film I watch' },
+    { metric: 'tutorial_collector', label: 'I’ve been buying discs for years' },
+    { metric: 'tutorial_casual', label: 'I’ve got discs lying around' },
+    { metric: 'tutorial_host', label: 'I want to watch with friends' },
+    { metric: 'tutorial_filmmaker', label: 'I make films' },
+    { metric: 'tutorial_skip', label: 'Just let me in', skipped: true },
+  ];
+  const PICK_DAYS = 7;
+
+  function tutorialPicks(rows) {
+    const known = {}; // day -> { metric: count }, for the days the rows name at all
+    const picked = {};
+    (Array.isArray(rows) ? rows : []).forEach((r) => {
+      if (!r || r.value === null || !isNum(Number(r.value)) || !/^\d{4}-\d{2}-\d{2}/.test(String(r.day))) return;
+      const d = String(r.day).slice(0, 10);
+      known[d] = known[d] || {};
+      if (PICKS.some((p) => p.metric === r.metric)) { picked[d] = true; known[d][r.metric] = Number(r.value); }
+    });
+    const first = Object.keys(picked).sort()[0];
+    if (!first) return null;
+    // the days since the first pick, as far as the rows go (a day with no row for a path is a day nobody chose it)
+    const all = Object.keys(known).filter((d) => d >= first).sort();
+    const days = all.slice(-PICK_DAYS).reverse();
+    const sum = (m) => all.reduce((t, d) => t + (known[d][m] || 0), 0);
+    const paths = PICKS.filter((p) => !p.skipped);
+    const chose = paths.reduce((t, p) => t + sum(p.metric), 0);
+    const skipped = sum('tutorial_skip');
+    const top = paths.map((p) => ({ p, n: sum(p.metric) })).sort((a, b) => b.n - a.n)[0];
+    const reading = chose
+      ? `${num(chose)} ${chose === 1 ? 'member has' : 'members have'} chosen a path since ${day(first)}; most chose “${esc(top.p.label)}”.`
+      : `${num(skipped)} ${skipped === 1 ? 'member has' : 'members have'} skipped the picker since ${day(first)}; no one has chosen a path yet.`;
+    const head = `<tr><th class="row" scope="col"><span class="small">Path</span></th><th scope="col">Total</th>${days.map((d) => `<th scope="col">${esc(day(d))}</th>`).join('')}</tr>`;
+    const line = (p) => `<tr${p.skipped ? ' class="skipped"' : ''}><th class="row" scope="row">${esc(p.label)}</th><td class="tot">${num(sum(p.metric))}</td>${days.map((d) => `<td>${num(known[d][p.metric] || 0)}</td>`).join('')}</tr>`;
+    const dayTotal = (d) => PICKS.reduce((t, p) => t + (known[d][p.metric] || 0), 0);
+    const foot = `<tr class="all"><th class="row" scope="row">All</th><td class="tot">${num(chose + skipped)}</td>${days.map((d) => `<td>${num(dayTotal(d))}</td>`).join('')}</tr>`;
+    return { reading, body: `<div class="scroll"><table class="picks"><caption class="sr">Tutorial picks, per day and in total</caption><thead>${head}</thead><tbody>${PICKS.map(line).join('')}</tbody><tfoot>${foot}</tfoot></table></div><p class="note">The first-run picker, counted once for each phone that sees it. Skipped is “Just let me in”. A day is a UTC day.</p>` };
+  }
+
   function doTheyPay(F) {
     const f = F.house_memberships_live;
     if (!f) return null;
@@ -141,7 +183,7 @@
     const latestDay = Object.keys(F).map((m) => F[m].day).sort().pop();
     $issue.textContent = latestDay ? `Insights, to ${day(latestDay)}` : 'Insights';
     $main.innerHTML = (preview ? '<p class="preview-band">Layout preview. These are not real figures.</p>' : '') +
-      section('This week', thisWeek(F)) + section('What they use', whatTheyUse(F)) + section('Do they come back', null) +
+      section('This week', thisWeek(F)) + section('What they use', whatTheyUse(F)) + section('Tutorial picks', tutorialPicks(d.rows), 'Begins when members first see the tutorials.') + section('Do they come back', null) +
       section('Do they pay', doTheyPay(F)) + section('Does the scan work', null) + section('What they’re saying', sayings(F, d));
   }
 
