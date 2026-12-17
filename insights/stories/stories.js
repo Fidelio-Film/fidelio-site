@@ -5,7 +5,7 @@
   'use strict';
   const SUPABASE_URL = 'https://xtnxvgpbqhzgldrjvvcj.supabase.co';
   const PUBLISHABLE_KEY = 'sb_publishable_PYWU8QQ2-URNjayCOcmeRQ_4cMUpa7G';
-  const TAGS = ['Announced', 'Rumored', 'Pre-order', 'Out Today'];
+  const TAGS = ['Rumored', 'Announced', 'Pre-order', 'Out'];  // the four tags Data's story edit accepts; blank clears the tag
   const $main = document.getElementById('main');
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const token = { get: () => sessionStorage.getItem('insights_token'), clear: () => sessionStorage.removeItem('insights_token') };
@@ -57,11 +57,11 @@
     $main.innerHTML = `<button class="back" id="back">← Find another story</button>
       <div class="edit"><h1 class="opener">Edit story</h1>
       <p class="reading">${esc(s.kind || '')}${s.live === false ? ' · withdrawn or not live' : ''}${s.edited && s.edited.at ? ` · last edited ${esc(String(s.edited.at).slice(0, 16).replace('T', ' '))}` : ''}</p>
-      <label for="headline">Headline</label><input id="headline" value="${esc(s.headline)}" maxlength="200">
+      <label for="headline">Headline</label><input id="headline" value="${esc(s.headline)}" maxlength="140">
       <label for="text">Text</label><textarea id="text">${esc(s.text)}</textarea>
       <label for="picture">Picture (a https address)</label><input id="picture" value="${esc(s.picture)}">${s.picture ? `<img class="pic" src="${esc(s.picture)}" alt="">` : ''}
       <label for="editions">Editions attached (ids, separated by commas)</label><input id="editions" value="${esc((s.editions || []).join(', '))}">
-      <label for="tag">Tag</label><select id="tag">${tags.map((t) => `<option${t === s.tag ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select>
+      <label for="tag">Tag</label><select id="tag"><option value=""${s.tag ? '' : ' selected'}>(no tag)</option>${tags.map((t) => `<option${t === s.tag ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select>
       <div class="actions"><button class="btn" id="save">Update</button><button class="btn quiet" id="withdraw">Withdraw story</button><span id="note" class="${note && note.err ? 'msg err' : 'msg'}">${esc(note && note.text)}</span></div></div>`;
     const $ = (id) => document.getElementById(id), nt = $('note');
     $('back').addEventListener('click', () => findScreen());
@@ -73,7 +73,7 @@
       if ($('text').value.trim() !== (s.text || '').trim()) fields.text = $('text').value;
       if ($('picture').value.trim() !== (s.picture || '')) fields.picture = $('picture').value;
       if (!same(eds, s.editions || [])) fields.editions = eds;
-      if ($('tag').value !== (s.tag || '')) fields.tag = $('tag').value;
+      if ($('tag').value !== (s.tag || '')) fields.tag = $('tag').value || null;
       if (!Object.keys(fields).length) { nt.className = 'msg'; nt.textContent = 'Nothing changed.'; return; }
       nt.className = 'msg'; nt.textContent = 'Saving.';
       try { editScreen((await call({ op: 'save', id: s.id, fields })).story, { text: 'Saved. It shows in the app now.' }); }
