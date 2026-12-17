@@ -1,417 +1,210 @@
 [
  {
-  "date": "2026-12-13",
-  "headline": "Second Sight Films announces Xtro on 4K and Blu-ray",
-  "label": "Second Sight Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Second Sight Films announced Xtro for release on 4K UHD and Blu-ray.",
-  "source": "https://secondsightfilms.co.uk/products/xtro-limited-edition-4k-uhd-blu-ray-pre-order-available-8th-march"
+  "date": "2026-12-16",
+  "headline": "Aura Entertainment announces The Beast on DVD",
+  "label": "Aura Entertainment",
+  "format": "DVD",
+  "street": "2027-01-26",
+  "summary": "Aura Entertainment announced The Beast for release on DVD, with the disc due out on January 26, 2027.",
+  "source": "https://gruv.com/products/the-beast-dvd-_1000869018"
  },
  {
-  "date": "2026-12-09",
-  "headline": "Closed Circuit is up for pre-order",
-  "label": "Transmission",
+  "date": "2026-12-16",
+  "headline": "Aura Entertainment announces The Beast on 4K",
+  "label": "Aura Entertainment",
+  "format": "4K UHD",
+  "street": "2027-01-26",
+  "summary": "Aura Entertainment announced The Beast for release on 4K UHD, with the disc due out on January 26, 2027.",
+  "source": "https://gruv.com/products/the-beast-4k-ultra-hd-uhd-_1000869626"
+ },
+ {
+  "date": "2026-12-16",
+  "headline": "88 Films announces Tragic Ceremony - The Italian Collection 95 on Blu-ray",
+  "label": "88 Films",
   "format": "Blu-ray",
-  "street": "2027-03-15",
-  "summary": "Closed Circuit is up for pre-order from Transmission on Blu-ray, with the disc due out on March 15, 2027.",
-  "source": "https://www.radiancefilms.co.uk/products/closed-circuit-le"
+  "street": "2027-03-01",
+  "summary": "88 Films announced Tragic Ceremony - The Italian Collection 95 for release on Blu-ray, with the disc due out on March 1, 2027.",
+  "source": "https://88-films.myshopify.com/products/tragic-ceremony-the-italian-collection-95-pre-order"
  },
  {
-  "date": "2026-12-09",
-  "headline": "The Hunters is up for pre-order",
-  "label": "Chasm Films",
-  "format": "Blu-ray",
-  "street": "2027-03-15",
-  "summary": "The Hunters is up for pre-order from Chasm Films on Blu-ray, with the disc due out on March 15, 2027.",
-  "source": "https://www.radiancefilms.co.uk/products/the-hunters-le"
- },
- {
-  "date": "2026-12-04",
-  "headline": "Memory announces Our Hero, Balthazar on Blu-ray",
-  "label": "Memory",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Memory announced Our Hero, Balthazar for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/our-hero-balthazar"
- },
- {
-  "date": "2026-12-04",
-  "headline": "Circle Collective announces Rhythm is a Dancer on Blu-ray",
-  "label": "Circle Collective",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Circle Collective announced Rhythm is a Dancer for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/rhythm-is-a-dancer"
- },
- {
-  "date": "2026-12-04",
-  "headline": "VHSHitfest announces La Cage aux Zombies on Blu-ray",
-  "label": "VHSHitfest",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "VHSHitfest announced La Cage aux Zombies for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/la-cage-aux-zombies"
- },
- {
-  "date": "2026-12-04",
-  "headline": "Kani announces Good for Nothing + Playback on Blu-ray",
-  "label": "Kani",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Kani announced Good for Nothing + Playback for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/good-for-nothing-playback"
- },
- {
-  "date": "2026-12-04",
-  "headline": "Dekanalog announces 2 By Laurynas Bareiša - Pilgrims and Drowning Dry on Blu-ray",
-  "label": "Dekanalog",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Dekanalog announced 2 By Laurynas Bareiša - Pilgrims and Drowning Dry for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/2-by-laurynas-bareisa-pilgrims-and-drowning-dry"
- },
- {
-  "date": "2026-12-04",
-  "headline": "Music Box Selects announces The Last One for the Road on Blu-ray",
-  "label": "Music Box Selects",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Music Box Selects announced The Last One for the Road for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/the-last-one-for-the-road"
- },
- {
-  "date": "2026-12-04",
-  "headline": "MVD Rewind Collection announces Sabotage / Mean Guns (Action Double Feature) on Blu-ray",
-  "label": "MVD Rewind Collection",
-  "format": "Blu-ray",
-  "street": "2027-03-23",
-  "summary": "MVD Rewind Collection announced Sabotage / Mean Guns (Action Double Feature) for release on Blu-ray, with the disc due out on March 23, 2027.",
-  "source": "https://mvdshop.com/products/sabotage-mean-guns-action-double-feature-blu-ray"
- },
- {
-  "date": "2026-12-03",
-  "headline": "Eureka Entertainment announces Tribal Lands the Western at Defa II on Blu-ray",
-  "label": "Eureka Entertainment",
-  "format": "Blu-ray",
-  "street": "2027-03-22",
-  "summary": "Eureka Entertainment announced Tribal Lands the Western at Defa II for release on Blu-ray, with the disc due out on March 22, 2027.",
-  "source": "https://www.instagram.com/reel/DgxSSi6iYSU/"
- },
- {
-  "date": "2026-12-03",
-  "headline": "Eureka Entertainment announces Body Parts on 4K and Blu-ray",
-  "label": "Eureka Entertainment",
+  "date": "2026-12-16",
+  "headline": "88 Films announces The Tenant on 4K and Blu-ray",
+  "label": "88 Films",
   "format": "4K UHD + Blu-ray",
   "street": "2027-03-22",
-  "summary": "Eureka Entertainment announced Body Parts for release on 4K UHD and Blu-ray, with the disc due out on March 22, 2027.",
-  "source": "https://www.instagram.com/reel/DgupvoihwkL/"
+  "summary": "88 Films announced The Tenant for release on 4K UHD and Blu-ray, with the disc due out on March 22, 2027.",
+  "source": "https://88-films.myshopify.com/products/the-tenant-pre-order"
  },
  {
-  "date": "2026-12-01",
-  "headline": "Sunrise: A Song of Two Humans is up for pre-order",
-  "label": "BFI",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Sunrise: A Song of Two Humans is up for pre-order from BFI on 4K UHD and Blu-ray.",
-  "source": "https://shop.bfi.org.uk/sunrise-a-song-of-two-humans-4k-uhd-blu-ray/"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Sanshiro Sugata is up for pre-order",
-  "label": "BFI",
+  "date": "2026-12-16",
+  "headline": "88 Films announces Saucy 70s on 4K",
+  "label": "88 Films",
   "format": "4K UHD",
-  "street": "",
-  "summary": "Sanshiro Sugata is up for pre-order from BFI on 4K UHD.",
-  "source": "https://shop.bfi.org.uk/sanshiro-sugata-4k-uhd/"
+  "street": "2027-03-22",
+  "summary": "88 Films announced Saucy 70s for release on 4K UHD, with the disc due out on March 22, 2027.",
+  "source": "https://88-films.myshopify.com/products/saucy-70s-pre-order"
  },
  {
-  "date": "2026-12-01",
-  "headline": "Racquet is up for pre-order",
-  "label": "MVD Classics",
-  "format": "DVD",
-  "street": "2026-12-15",
-  "summary": "Racquet is up for pre-order from MVD Classics on DVD.",
-  "source": "https://mvdshop.com/products/racquet-dvd"
+  "date": "2026-12-16",
+  "headline": "88 Films announces My Dear Killer - The Italian Collection 94 on 4K and Blu-ray",
+  "label": "88 Films",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-03-22",
+  "summary": "88 Films announced My Dear Killer - The Italian Collection 94 for release on 4K UHD and Blu-ray, with the disc due out on March 22, 2027.",
+  "source": "https://88-films.myshopify.com/products/my-dear-killer-pre-order"
  },
  {
-  "date": "2026-12-01",
-  "headline": "Hard-Ons - Most Australian Band Ever! is up for pre-order",
-  "label": "MVD Visual",
+  "date": "2026-12-16",
+  "headline": "88 Films announces The Bloodstained Shadow - The Italian Collection 02 on 4K and Blu-ray",
+  "label": "88 Films",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-03-22",
+  "summary": "88 Films announced The Bloodstained Shadow - The Italian Collection 02 for release on 4K UHD and Blu-ray, with the disc due out on March 22, 2027.",
+  "source": "https://88-films.myshopify.com/products/the-bloodstained-shadow-the-italian-collection-02-pre-order"
+ },
+ {
+  "date": "2026-12-16",
+  "headline": "88 Films announces The Bird People in China WEBSITE EXCLUSIVE on Blu-ray",
+  "label": "88 Films",
   "format": "Blu-ray",
-  "street": "2027-01-22",
-  "summary": "Hard-Ons - Most Australian Band Ever! is up for pre-order from MVD Visual on Blu-ray, with the disc due out on January 22, 2027.",
-  "source": "https://mvdshop.com/products/hard-ons-the-most-australian-band-ever-blu-ray"
+  "street": "2027-03-22",
+  "summary": "88 Films announced The Bird People in China WEBSITE EXCLUSIVE for release on Blu-ray, with the disc due out on March 22, 2027.",
+  "source": "https://88-films.myshopify.com/products/the-bird-people-in-china-website-exclusive-pre-order"
  },
  {
-  "date": "2026-12-01",
-  "headline": "Ken Russell’s The Devils is up for pre-order",
-  "label": "BFI",
-  "format": "4K UHD",
-  "street": "",
-  "summary": "Ken Russell’s The Devils is up for pre-order from BFI on 4K UHD.",
-  "source": "https://shop.bfi.org.uk/ken-russell-s-the-devils-standard-edition-4kuhd/"
- },
- {
-  "date": "2026-12-01",
-  "headline": "The Devils is up for pre-order",
-  "label": "BFI",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "The Devils is up for pre-order from BFI on 4K UHD and Blu-ray.",
-  "source": "https://shop.bfi.org.uk/ken-russell-s-the-devils-the-director-s-cut-collector-s-edition-4k-uhd-uk-x-rated-us-r-rated-blu-ray/"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Animal Farm is up for pre-order",
-  "label": "BFI",
-  "format": "4K UHD",
-  "street": "",
-  "summary": "Animal Farm is up for pre-order from BFI on 4K UHD.",
-  "source": "https://shop.bfi.org.uk/animal-farm-4k-uhd/"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces That Day, On The Beach on 4K and Blu-ray",
-  "label": "Shout! Studios",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-09",
-  "summary": "Shout! Studios announced That Day, On The Beach for release on 4K UHD and Blu-ray, with the disc due out on February 9, 2027.",
-  "source": "https://gruv.com/products/that-day-on-the-beach-4k-ultra-hd-blu-ray-uhd-_1000867900"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces Stephen Chow: The Golden Princess Years on 4K and Blu-ray",
-  "label": "Shout! Studios",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-23",
-  "summary": "Shout! Studios announced Stephen Chow: The Golden Princess Years for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
-  "source": "https://gruv.com/products/stephen-chow-the-golden-princess-years-4k-ultra-hd-blu-ray-uhd-_1000867878"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces The Shadow’s Edge on Blu-ray",
-  "label": "Shout! Studios",
+  "date": "2026-12-16",
+  "headline": "88 Films announces Lover of the Last Empress on Blu-ray",
+  "label": "88 Films",
   "format": "Blu-ray",
-  "street": "2027-02-09",
-  "summary": "Shout! Studios announced The Shadow’s Edge for release on Blu-ray, with the disc due out on February 9, 2027.",
-  "source": "https://gruv.com/products/the-shadow-s-edge-blu-ray-_1000867882"
+  "street": "2027-03-15",
+  "summary": "88 Films announced Lover of the Last Empress for release on Blu-ray, with the disc due out on March 15, 2027.",
+  "source": "https://88-films.myshopify.com/products/lover-of-the-last-empress-pre-order"
  },
  {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces RoboCop 3 on 4K and Blu-ray",
-  "label": "Shout! Studios",
+  "date": "2026-12-15",
+  "headline": "Criterion announces March 2027 releases",
+  "label": "The Criterion Collection",
   "format": "4K UHD + Blu-ray",
-  "street": "2027-02-16",
-  "summary": "Shout! Studios announced RoboCop 3 for release on 4K UHD and Blu-ray, with the disc due out on February 16, 2027.",
-  "source": "https://gruv.com/products/robocop-3-steelbook-limited-edition-steelbook-4k-ultra-hd-blu-ray-uhd-_1000867434"
+  "street": "2027-03-01",
+  "summary": "The Criterion Collection announced March 2027 releases for release on 4K UHD and Blu-ray, with the disc due out on March 1, 2027.",
+  "source": "https://www.criterion.com/coming-soon"
  },
  {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces Pinocchio: Unstrung on DVD",
-  "label": "Shout! Studios",
-  "format": "DVD",
-  "street": "2027-02-02",
-  "summary": "Shout! Studios announced Pinocchio: Unstrung for release on DVD, with the disc due out on February 2, 2027.",
-  "source": "https://gruv.com/products/pinocchio-unstrung-dvd-dvd-_1000867869"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces The Imaginary on 4K and Blu-ray",
-  "label": "Shout! Studios",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-23",
-  "summary": "Shout! Studios announced The Imaginary for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
-  "source": "https://gruv.com/products/the-imaginary-4k-ultra-hd-blu-ray-uhd-_1000861124"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces Hunt For The Wilderpeople on 4K and Blu-ray",
-  "label": "Shout! Studios",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-23",
-  "summary": "Shout! Studios announced Hunt For The Wilderpeople for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
-  "source": "https://gruv.com/products/hunt-for-the-wilderpeople-collector-s-edition-4k-ultra-hd-blu-ray-uhd-_1000867868"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces Fire in the Sky on 4K and Blu-ray",
-  "label": "Shout! Studios",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-23",
-  "summary": "Shout! Studios announced Fire in the Sky for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
-  "source": "https://gruv.com/products/fire-in-the-sky-collector-s-edition-4k-ultra-hd-blu-ray-uhd-_1000867423"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces Dark Shadows on 4K and Blu-ray",
-  "label": "Shout! Studios",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-16",
-  "summary": "Shout! Studios announced Dark Shadows for release on 4K UHD and Blu-ray, with the disc due out on February 16, 2027.",
-  "source": "https://gruv.com/products/dark-shadows-steelbook-limited-edition-steelbook-4k-ultra-hd-blu-ray-uhd-_1000867419"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces Cecil B. Demented on 4K and Blu-ray",
-  "label": "Shout! Studios",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-09",
-  "summary": "Shout! Studios announced Cecil B. Demented for release on 4K UHD and Blu-ray, with the disc due out on February 9, 2027.",
-  "source": "https://gruv.com/products/cecil-b-demented-collector-s-edition-4k-ultra-hd-blu-ray-uhd-_1000867893"
- },
- {
-  "date": "2026-12-01",
-  "headline": "Shout! Studios announces Any Given Sunday on 4K and Blu-ray",
-  "label": "Shout! Studios",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-16",
-  "summary": "Shout! Studios announced Any Given Sunday for release on 4K UHD and Blu-ray, with the disc due out on February 16, 2027.",
-  "source": "https://gruv.com/products/any-given-sunday-steelbook-limited-edition-steelbook-4k-ultra-hd-blu-ray-uhd-_1000862827"
- },
- {
-  "date": "2026-12-01",
-  "headline": "The Crowd is up for pre-order",
-  "label": "Flicker Alley",
-  "format": "Blu-ray",
-  "street": "2026-12-08",
-  "summary": "The Crowd is up for pre-order from Flicker Alley on Blu-ray.",
-  "source": "https://www.flickeralley.com/products/the-crowd"
- },
- {
-  "date": "2026-12-01",
-  "headline": "High and Low is up for pre-order",
-  "label": "BFI",
+  "date": "2026-12-15",
+  "headline": "Arrow Video announces The Omega Man on 4K",
+  "label": "Arrow Video",
   "format": "4K UHD",
-  "street": "",
-  "summary": "High and Low is up for pre-order from BFI on 4K UHD.",
-  "source": "https://shop.bfi.org.uk/high-and-low-4k-uhd/"
+  "street": "2027-03-22",
+  "summary": "Arrow Video announced The Omega Man for release on 4K UHD, with the disc due out on March 22, 2027.",
+  "source": "https://www.arrowfilms.com/p/4k/the-omega-man-limited-edition-4k-uhd/18186113/"
  },
  {
-  "date": "2026-11-30",
-  "headline": "When Harry Met Sally is up for pre-order",
+  "date": "2026-12-15",
+  "headline": "Arrow Video announces The Mission on Blu-ray",
   "label": "Arrow Video",
   "format": "Blu-ray",
-  "street": "",
-  "summary": "When Harry Met Sally is up for pre-order from Arrow Video on Blu-ray.",
-  "source": "https://www.arrowfilms.com/p/when-harry-met-sally-limited-edition-blu-ray/18077896/?switchcurrency=GBP&shippingcountry=GB"
- },
- {
-  "date": "2026-11-30",
-  "headline": "Blue Velvet is up for pre-order",
-  "label": "Arrow Video",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Blue Velvet is up for pre-order from Arrow Video on Blu-ray.",
-  "source": "https://www.arrowfilms.com/p/blue-velvet-limited-edition-blu-ray/18077908/?switchcurrency=GBP&shippingcountry=GB"
- },
- {
-  "date": "2026-11-30",
-  "headline": "The Big Heat is up for pre-order",
-  "label": "Arrow Video",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "The Big Heat is up for pre-order from Arrow Video on Blu-ray.",
-  "source": "https://www.arrowfilms.com/p/blu-ray/the-big-heat-limited-edition-blu-ray/18106588/?switchcurrency=GBP&shippingcountry=GB"
- },
- {
-  "date": "2026-11-28",
-  "headline": "Severin Films announces Oddity on 4K and Blu-ray",
-  "label": "Severin Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Severin Films announced Oddity for release on 4K UHD and Blu-ray.",
-  "source": "https://severinfilms.com/products/oddity-2-disc-4k-uhd-w-le-solid-wood-collectors-box"
- },
- {
-  "date": "2026-11-28",
-  "headline": "Severin Films announces Hollywood Chainsaw Hookers on 4K and Blu-ray",
-  "label": "Severin Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Severin Films announced Hollywood Chainsaw Hookers for release on 4K UHD and Blu-ray.",
-  "source": "https://severinfilms.com/products/hollywood-chainsaw-hookers-3-disc-4k-uhd-cd-soundtrack-w-le-slipcover"
- },
- {
-  "date": "2026-11-28",
-  "headline": "Severin Films announces The Goodbye Kiss on 4K and Blu-ray",
-  "label": "Severin Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Severin Films announced The Goodbye Kiss for release on 4K UHD and Blu-ray.",
-  "source": "https://severinfilms.com/products/the-goodbye-kiss-2-disc-4k-uhd-w-le-slipcover"
- },
- {
-  "date": "2026-11-28",
-  "headline": "Severin Films announces The Exterminators Of The Year 3000 on 4K and Blu-ray",
-  "label": "Severin Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Severin Films announced The Exterminators Of The Year 3000 for release on 4K UHD and Blu-ray.",
-  "source": "https://severinfilms.com/products/the-exterminators-of-the-year-3000-2-disc-4k-uhd-w-le-slipcover"
- },
- {
-  "date": "2026-11-28",
-  "headline": "Severin Films announces Demons Of The Mind on 4K and Blu-ray",
-  "label": "Severin Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Severin Films announced Demons Of The Mind for release on 4K UHD and Blu-ray.",
-  "source": "https://severinfilms.com/products/demons-of-the-mind-2-disc-4k-uhd-booklet-w-le-slipcover"
- },
- {
-  "date": "2026-11-28",
-  "headline": "Arrow Video announces The Mission on 4K and Blu-ray",
-  "label": "Arrow Video",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-23",
-  "summary": "Arrow Video announced The Mission for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
+  "street": "2027-02-22",
+  "summary": "Arrow Video announced The Mission for release on Blu-ray, with the disc due out on February 22, 2027.",
   "source": "https://www.arrowfilms.com/p/4k/the-mission-limited-edition-4k-uhd/18168073/"
  },
  {
-  "date": "2026-11-28",
-  "headline": "Arrow Video announces The Hidden on 4K and Blu-ray",
+  "date": "2026-12-15",
+  "headline": "Arrow Video announces The Hidden on Blu-ray",
   "label": "Arrow Video",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-09",
-  "summary": "Arrow Video announced The Hidden for release on 4K UHD and Blu-ray, with the disc due out on February 9, 2027.",
+  "format": "Blu-ray",
+  "street": "2027-02-08",
+  "summary": "Arrow Video announced The Hidden for release on Blu-ray, with the disc due out on February 8, 2027.",
   "source": "https://www.arrowfilms.com/p/4k/the-hidden-limited-edition-4k-uhd/18168074/"
  },
  {
-  "date": "2026-11-28",
-  "headline": "Master of the Flying Guillotine is up for pre-order",
-  "label": "Severin Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "2026-11-27",
-  "summary": "Master of the Flying Guillotine is up for pre-order from Severin Films on 4K UHD and Blu-ray.",
-  "source": "https://severinfilms.com/products/master-of-the-flying-guillotine-3-disc-4k-uhd-w-le-rigid-slipcase"
- },
- {
-  "date": "2026-11-28",
-  "headline": "Severin Films announces You'll Die At Midnight on Blu-ray",
-  "label": "Severin Films",
+  "date": "2026-12-15",
+  "headline": "Arrow Video announces The Big Heat on Blu-ray",
+  "label": "Arrow Video",
   "format": "Blu-ray",
-  "street": "",
-  "summary": "Severin Films announced You'll Die At Midnight for release on Blu-ray.",
-  "source": "https://severinfilms.com/products/youll-die-at-midnight-blu-ray-w-le-slipcover"
+  "street": "2027-01-25",
+  "summary": "Arrow Video announced The Big Heat for release on Blu-ray, with the disc due out on January 25, 2027.",
+  "source": "https://www.arrowfilms.com/p/4k/the-big-heat-limited-edition-4k-uhd/18106590/"
  },
  {
-  "date": "2026-11-28",
-  "headline": "Severin Films announces Mondo Candido on 4K and Blu-ray",
-  "label": "Severin Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Severin Films announced Mondo Candido for release on 4K UHD and Blu-ray.",
-  "source": "https://severinfilms.com/products/mondo-candido-3-disc-4k-uhd-w-le-slipcover"
+  "date": "2026-12-15",
+  "headline": "Arrow Video announces Assassins on 4K",
+  "label": "Arrow Video",
+  "format": "4K UHD",
+  "street": "2027-03-22",
+  "summary": "Arrow Video announced Assassins for release on 4K UHD, with the disc due out on March 22, 2027.",
+  "source": "https://www.arrowfilms.com/p/4k/assassins-limited-edition-4k-uhd/18186114/"
  },
  {
-  "date": "2026-11-28",
-  "headline": "Severin Films announces The Golden Glove on Blu-ray",
-  "label": "Severin Films",
+  "date": "2026-12-15",
+  "headline": "VCI Entertainment announces Que Bonita Amor on DVD",
+  "label": "VCI Entertainment",
+  "format": "DVD",
+  "street": "2027-02-16",
+  "summary": "VCI Entertainment announced Que Bonita Amor for release on DVD, with the disc due out on February 16, 2027.",
+  "source": "https://vcientertainment.com/product/que-bonita-amor-dvd"
+ },
+ {
+  "date": "2026-12-15",
+  "headline": "VCI Entertainment announces La Bestia Negra on DVD",
+  "label": "VCI Entertainment",
+  "format": "DVD",
+  "street": "2027-02-09",
+  "summary": "VCI Entertainment announced La Bestia Negra for release on DVD, with the disc due out on February 9, 2027.",
+  "source": "https://vcientertainment.com/product/la-bestia-negra-dvd"
+ },
+ {
+  "date": "2026-12-14",
+  "headline": "Cult Epics announces Just Jaeckin Collection on Blu-ray",
+  "label": "Cult Epics",
   "format": "Blu-ray",
-  "street": "",
-  "summary": "Severin Films announced The Golden Glove for release on Blu-ray.",
-  "source": "https://severinfilms.com/products/the-golden-glove-blu-ray-w-le-slipcover"
+  "street": "2026-12-15",
+  "summary": "Cult Epics announced Just Jaeckin Collection for release on Blu-ray.",
+  "source": "https://www.instagram.com/reel/Dg78JcuSsH0/"
+ },
+ {
+  "date": "2026-12-14",
+  "headline": "Arrow Video announces RocknRolla on 4K",
+  "label": "Arrow Video",
+  "format": "4K UHD",
+  "street": "2027-03-22",
+  "summary": "Arrow Video announced RocknRolla for release on 4K UHD, with the disc due out on March 22, 2027.",
+  "source": "https://www.arrowfilms.com/p/4k/rocknrolla-limited-edition-4k-uhd/18186116/"
+ },
+ {
+  "date": "2026-12-13",
+  "headline": "Unearthed Films announces Trauma on Blu-ray",
+  "label": "Unearthed Films",
+  "format": "Blu-ray",
+  "street": "2026-12-15",
+  "summary": "Unearthed Films announced Trauma for release on Blu-ray.",
+  "source": "https://www.instagram.com/p/Dg4GtR6DaGK/"
+ },
+ {
+  "date": "2026-12-12",
+  "headline": "GKIDS/Shout Factory announces cocoon - One Summer of Girlhood on Blu-ray",
+  "label": "GKIDS/Shout Factory",
+  "format": "Blu-ray",
+  "street": "2027-01-19",
+  "summary": "GKIDS/Shout Factory announced cocoon - One Summer of Girlhood for release on Blu-ray, with the disc due out on January 19, 2027.",
+  "source": "https://www.instagram.com/p/Dg3b2PsmyLd/"
+ },
+ {
+  "date": "2026-12-09",
+  "headline": "GKIDS/Shout Factory announces Shaun the Sheep: The Beast of Mossy Bottom on Blu-ray and DVD",
+  "label": "GKIDS/Shout Factory",
+  "format": "Blu-ray",
+  "street": "2027-01-26",
+  "summary": "GKIDS/Shout Factory announced Shaun the Sheep: The Beast of Mossy Bottom for release on Blu-ray, with the disc due out on January 26, 2027.",
+  "source": "https://www.instagram.com/p/DgvEYvem6JC/"
+ },
+ {
+  "date": "2026-12-03",
+  "headline": "Altered Innocence announces Zerophilia on Blu-ray",
+  "label": "Altered Innocence",
+  "format": "Blu-ray",
+  "street": "2027-02-01",
+  "summary": "Altered Innocence announced Zerophilia for release on Blu-ray, with the disc due out on February 1, 2027.",
+  "source": "https://www.instagram.com/reel/Dgf1zybxzfl/"
  },
  {
   "date": "2026-11-28",
@@ -441,102 +234,291 @@
   "source": "https://www.arrowfilms.com/p/4k/a-bay-of-blood-limited-edition-4k-uhd/18168065/"
  },
  {
-  "date": "2026-11-27",
-  "headline": "Vinegar Syndrome Labs announces Hysteria on Blu-ray",
-  "label": "Vinegar Syndrome Labs",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Vinegar Syndrome Labs announced Hysteria for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/hysteria"
- },
- {
-  "date": "2026-11-27",
-  "headline": "Vinegar Syndrome Archive announces Lost Souls on Blu-ray",
-  "label": "Vinegar Syndrome Archive",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Vinegar Syndrome Archive announced Lost Souls for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/lost-souls"
- },
- {
-  "date": "2026-11-27",
-  "headline": "Vinegar Syndrome announces Star 80 on 4K and Blu-ray",
-  "label": "Vinegar Syndrome",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Vinegar Syndrome announced Star 80 for release on 4K UHD and Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/star-80"
- },
- {
-  "date": "2026-11-27",
-  "headline": "Vinegar Syndrome announces Shaw Scares: Volume 2 on Blu-ray",
-  "label": "Vinegar Syndrome",
-  "format": "Blu-ray",
-  "street": "",
-  "summary": "Vinegar Syndrome announced Shaw Scares: Volume 2 for release on Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/shaw-scares-volume-2"
- },
- {
-  "date": "2026-11-27",
-  "headline": "Cinématographe announces Scarecrow on 4K and Blu-ray",
-  "label": "Cinématographe",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Cinématographe announced Scarecrow for release on 4K UHD and Blu-ray.",
-  "source": "https://vinegarsyndrome.com/products/scarecrow"
- },
- {
-  "date": "2026-11-26",
-  "headline": "Creature is up for pre-order",
-  "label": "88 Films",
-  "format": "4K UHD",
-  "street": "2027-01-25",
-  "summary": "Creature is up for pre-order from 88 Films on 4K UHD, with the disc due out on January 25, 2027.",
-  "source": "https://88-films.myshopify.com/products/creature-pre-order"
- },
- {
-  "date": "2026-11-26",
-  "headline": "Bloodsucking Freaks is up for pre-order",
-  "label": "88 Films",
-  "format": "Blu-ray",
-  "street": "2027-01-25",
-  "summary": "Bloodsucking Freaks is up for pre-order from 88 Films on Blu-ray, with the disc due out on January 25, 2027.",
-  "source": "https://88-films.myshopify.com/products/bloodsucking-freaks-pre-order"
- },
- {
-  "date": "2026-11-26",
-  "headline": "RaroVideo UK announces Gang War in Milan on Blu-ray",
-  "label": "RaroVideo UK",
-  "format": "Blu-ray",
-  "street": "2026-12-07",
-  "summary": "RaroVideo UK announced Gang War in Milan for release on Blu-ray.",
-  "source": "https://www.radiancefilms.co.uk/products/gang-war-in-milan"
- },
- {
-  "date": "2026-11-26",
-  "headline": "RaroVideo UK announces Death Occurred Last Night on Blu-ray",
-  "label": "RaroVideo UK",
-  "format": "Blu-ray",
-  "street": "2026-12-07",
-  "summary": "RaroVideo UK announced Death Occurred Last Night for release on Blu-ray.",
-  "source": "https://www.radiancefilms.co.uk/products/death-occurred-last-night"
- },
- {
-  "date": "2026-11-26",
-  "headline": "RaroVideo UK announces The Boss on Blu-ray",
-  "label": "RaroVideo UK",
-  "format": "Blu-ray",
-  "street": "2026-12-07",
-  "summary": "RaroVideo UK announced The Boss for release on Blu-ray.",
-  "source": "https://www.radiancefilms.co.uk/products/the-boss"
- },
- {
   "date": "2026-11-25",
-  "headline": "Severin Films announces Bloody Moon on 4K",
-  "label": "Severin Films",
+  "headline": "Shout! Studios announces Wildwood on 4K UHD, Blu-ray and DVD",
+  "label": "Shout! Studios",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-01-12",
+  "summary": "Shout! Studios announced Wildwood for release on 4K UHD and Blu-ray, with the disc due out on January 12, 2027.",
+  "source": "https://gruv.com/products/wildwood-limited-edition-4k-ultra-hd-steelbook-blu-ray-uhd-_1000867890"
+ },
+ {
+  "date": "2026-11-18",
+  "headline": "MVD Rewind Collection announces When the Bullet Hits the Bone on Blu-ray",
+  "label": "MVD Rewind Collection",
+  "format": "Blu-ray",
+  "street": "2027-02-02",
+  "summary": "MVD Rewind Collection announced When the Bullet Hits the Bone for release on Blu-ray, with the disc due out on February 2, 2027.",
+  "source": "https://mvdshop.com/products/when-the-bullet-hits-the-bone-blu-ray"
+ },
+ {
+  "date": "2026-11-14",
+  "headline": "Arrow Video announces Thief on 4K",
+  "label": "Arrow Video",
   "format": "4K UHD",
-  "street": "",
-  "summary": "Severin Films announced Bloody Moon for release on 4K UHD.",
-  "source": "https://bsky.app/profile/severinfilms.bsky.social/post/3n33x7fxank2c"
+  "street": "2026-12-07",
+  "summary": "Arrow Video announced Thief for release on 4K UHD.",
+  "source": "https://www.arrowfilms.com/p/thief-4k-uhd/18119578/"
+ },
+ {
+  "date": "2026-11-14",
+  "headline": "Arrow Video announces Bullet in the Head on 4K and Blu-ray",
+  "label": "Arrow Video",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-01-11",
+  "summary": "Arrow Video announced Bullet in the Head for release on 4K UHD and Blu-ray, with the disc due out on January 11, 2027.",
+  "source": "https://www.arrowfilms.com/p/bullet-in-the-head-4k-uhd/18119579/"
+ },
+ {
+  "date": "2026-11-14",
+  "headline": "Arrow Video announces Jason Goes To Hell on 4K",
+  "label": "Arrow Video",
+  "format": "4K UHD",
+  "street": "2027-01-11",
+  "summary": "Arrow Video announced Jason Goes To Hell for release on 4K UHD, with the disc due out on January 11, 2027.",
+  "source": "https://www.arrowfilms.com/p/jason-goes-to-hell-4k-uhd/18119570/"
+ },
+ {
+  "date": "2026-11-14",
+  "headline": "Second Sight Films announces Gangster No. 1 on 4K and Blu-ray",
+  "label": "Second Sight Films",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-01-25",
+  "summary": "Second Sight Films announced Gangster No. 1 for release on 4K UHD and Blu-ray, with the disc due out on January 25, 2027.",
+  "source": "https://secondsightfilms.co.uk/products/gangster-no-1-4k-uhd"
+ },
+ {
+  "date": "2026-11-14",
+  "headline": "MVD Rewind Collection announces The House on Sorority Row on 4K and Blu-ray",
+  "label": "MVD Rewind Collection",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-02-02",
+  "summary": "MVD Rewind Collection announced The House on Sorority Row for release on 4K UHD and Blu-ray, with the disc due out on February 2, 2027.",
+  "source": "https://mvdshop.com/products/the-house-on-sorority-row-4k-ultra-hd-blu-ray"
+ },
+ {
+  "date": "2026-11-11",
+  "headline": "Severin Films announces Russ Meyer's Common-Law Cabin on 4K and Blu-ray",
+  "label": "Severin Films",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-02-23",
+  "summary": "Severin Films announced Russ Meyer's Common-Law Cabin for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
+  "source": "https://severinfilms.com/products/russ-meyers-common-law-cabin-2-disc-4k-uhd-w-slipcover"
+ },
+ {
+  "date": "2026-11-11",
+  "headline": "Severin Films announces Russ Meyer's Cherry, Harry & Raquel! on 4K and Blu-ray",
+  "label": "Severin Films",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-02-23",
+  "summary": "Severin Films announced Russ Meyer's Cherry, Harry & Raquel! for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
+  "source": "https://severinfilms.com/products/russ-meyers-cherry-harry-raquel-2-disc-4k-uhd-w-slipcover"
+ },
+ {
+  "date": "2026-11-11",
+  "headline": "Severin Films announces Russ Meyer's Blacksnake! on 4K and Blu-ray",
+  "label": "Severin Films",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-02-23",
+  "summary": "Severin Films announced Russ Meyer's Blacksnake! for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
+  "source": "https://severinfilms.com/products/russ-meyers-blacksnake-2-disc-4k-uhd-w-slipcover"
+ },
+ {
+  "date": "2026-11-02",
+  "headline": "Kino Lorber announces Winter of the Crow on Blu-ray and DVD",
+  "label": "Kino Lorber",
+  "format": "Blu-ray",
+  "street": "2027-01-12",
+  "summary": "Kino Lorber announced Winter of the Crow for release on Blu-ray, with the disc due out on January 12, 2027.",
+  "source": "https://www.kinolorber.com/product/winter-of-the-crow"
+ },
+ {
+  "date": "2026-11-02",
+  "headline": "Kino Lorber announces Rio Lobo on 4K UHD and Blu-ray",
+  "label": "Kino Lorber",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-01-26",
+  "summary": "Kino Lorber announced Rio Lobo for release on 4K UHD and Blu-ray, with the disc due out on January 26, 2027.",
+  "source": "https://www.kinolorber.com/product/rio-lobo"
+ },
+ {
+  "date": "2026-11-02",
+  "headline": "Kino Lorber announces El Dorado on 4K UHD",
+  "label": "Kino Lorber",
+  "format": "4K UHD",
+  "street": "2027-01-26",
+  "summary": "Kino Lorber announced El Dorado for release on 4K UHD, with the disc due out on January 26, 2027.",
+  "source": "https://www.kinolorber.com/product/el-dorado"
+ },
+ {
+  "date": "2026-11-02",
+  "headline": "Shout! Studios announces Speed Racer (1967): The Complete Series on DVD",
+  "label": "Shout! Studios",
+  "format": "DVD",
+  "street": "2027-01-12",
+  "summary": "Shout! Studios announced Speed Racer (1967): The Complete Series for release on DVD, with the disc due out on January 12, 2027.",
+  "source": "https://gruv.com/products/speed-racer-1967-the-complete-series-dvd-_1000864053"
+ },
+ {
+  "date": "2026-11-02",
+  "headline": "Shout! Studios announces Shaun The Sheep: The Beast Of Mossy Bottom on Blu-ray and DVD",
+  "label": "Shout! Studios",
+  "format": "Blu-ray",
+  "street": "2027-01-26",
+  "summary": "Shout! Studios announced Shaun The Sheep: The Beast Of Mossy Bottom for release on Blu-ray, with the disc due out on January 26, 2027.",
+  "source": "https://gruv.com/products/shaun-the-sheep-the-beast-of-mossy-bottom-dvd-dvd-_1000867909"
+ },
+ {
+  "date": "2026-11-02",
+  "headline": "Shout! Studios announces My Bloody Valentine on 4K UHD and Blu-ray",
+  "label": "Shout! Studios",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-01-26",
+  "summary": "Shout! Studios announced My Bloody Valentine for release on 4K UHD and Blu-ray, with the disc due out on January 26, 2027.",
+  "source": "https://gruv.com/products/my-bloody-valentine-1981-limited-edition-steelbook-4k-uhd-limited-edition-4k-steelbook-blu-ray-uhd-_1000867389"
+ },
+ {
+  "date": "2026-11-02",
+  "headline": "Shout! Studios announces Cocoon - One Summer of Girlhood on Blu-ray",
+  "label": "Shout! Studios",
+  "format": "Blu-ray",
+  "street": "2027-01-19",
+  "summary": "Shout! Studios announced Cocoon - One Summer of Girlhood for release on Blu-ray, with the disc due out on January 19, 2027.",
+  "source": "https://gruv.com/products/cocoon-one-summer-of-girlhood-bd-blu-ray-_1000867905"
+ },
+ {
+  "date": "2026-10-31",
+  "headline": "Arrow Video announces Freeway Collection on 4K",
+  "label": "Arrow Video",
+  "format": "4K UHD",
+  "street": "2027-01-25",
+  "summary": "Arrow Video announced Freeway Collection for release on 4K UHD, with the disc due out on January 25, 2027.",
+  "source": "https://www.arrowfilms.com/p/4k/freeway-collection-limited-edition-4k-uhd/18106592/"
+ },
+ {
+  "date": "2026-10-31",
+  "headline": "Arrow Video announces Under Siege 2: Dark Territory on 4K",
+  "label": "Arrow Video",
+  "format": "4K UHD",
+  "street": "2027-01-11",
+  "summary": "Arrow Video announced Under Siege 2: Dark Territory for release on 4K UHD, with the disc due out on January 11, 2027.",
+  "source": "https://www.arrowfilms.com/p/4k/under-siege-2-dark-territory-limited-edition-4k-uhd/18106594/"
+ },
+ {
+  "date": "2026-10-30",
+  "headline": "Kino Lorber announces Murder by the Clock on Blu-ray",
+  "label": "Kino Lorber",
+  "format": "Blu-ray",
+  "street": "2027-01-19",
+  "summary": "Kino Lorber announced Murder by the Clock for release on Blu-ray, with the disc due out on January 19, 2027.",
+  "source": "https://www.kinolorber.com/product/murder-by-the-clock"
+ },
+ {
+  "date": "2026-10-30",
+  "headline": "Kino Lorber announces Big Jake on 4K UHD",
+  "label": "Kino Lorber",
+  "format": "4K UHD",
+  "street": "2027-01-19",
+  "summary": "Kino Lorber announced Big Jake for release on 4K UHD, with the disc due out on January 19, 2027.",
+  "source": "https://www.kinolorber.com/product/big-jake-4kuhd"
+ },
+ {
+  "date": "2026-10-21",
+  "headline": "Arrow Video announces Pedicab Driver on 4K and Blu-ray",
+  "label": "Arrow Video",
+  "format": "4K UHD + Blu-ray",
+  "street": "2026-12-14",
+  "summary": "Arrow Video announced Pedicab Driver for release on 4K UHD and Blu-ray.",
+  "source": "https://www.arrowfilms.com/p/pedicab-driver-limited-edition-blu-ray/18077897/"
+ },
+ {
+  "date": "2026-10-21",
+  "headline": "Arrow Video announces Logan's Run on 4K and Blu-ray",
+  "label": "Arrow Video",
+  "format": "4K UHD + Blu-ray",
+  "street": "2026-12-14",
+  "summary": "Arrow Video announced Logan's Run for release on 4K UHD and Blu-ray.",
+  "source": "https://www.arrowfilms.com/p/logans-run-limited-edition-blu-ray/18077903/"
+ },
+ {
+  "date": "2026-10-21",
+  "headline": "Arrow Video announces Bullitt on 4K and Blu-ray",
+  "label": "Arrow Video",
+  "format": "4K UHD + Blu-ray",
+  "street": "2026-12-07",
+  "summary": "Arrow Video announced Bullitt for release on 4K UHD and Blu-ray.",
+  "source": "https://www.arrowfilms.com/p/bullitt-limited-edition-blu-ray/18077906/"
+ },
+ {
+  "date": "2026-10-15",
+  "headline": "Kino Lorber announces The Nutty Professor on 4K UHD",
+  "label": "Kino Lorber",
+  "format": "4K UHD",
+  "street": "2026-12-22",
+  "summary": "Kino Lorber announced The Nutty Professor for release on 4K UHD, with the disc due out on December 22, 2026.",
+  "source": "https://www.kinolorber.com/product/the-nutty-professor"
+ },
+ {
+  "date": "2026-10-14",
+  "headline": "Kino Lorber announces The River Wild on 4K UHD and Blu-ray",
+  "label": "Kino Lorber",
+  "format": "4K UHD + Blu-ray",
+  "street": "2026-12-15",
+  "summary": "Kino Lorber announced The River Wild for release on 4K UHD and Blu-ray.",
+  "source": "https://www.kinolorber.com/product/the-river-wild"
+ },
+ {
+  "date": "2026-10-14",
+  "headline": "Kino Lorber announces Inside Man on 4K UHD",
+  "label": "Kino Lorber",
+  "format": "4K UHD",
+  "street": "2026-12-15",
+  "summary": "Kino Lorber announced Inside Man for release on 4K UHD.",
+  "source": "https://www.kinolorber.com/product/inside-man"
+ },
+ {
+  "date": "2026-10-13",
+  "headline": "Kino Lorber announces Urban Cowboy on 4K UHD",
+  "label": "Kino Lorber",
+  "format": "4K UHD",
+  "street": "2026-12-15",
+  "summary": "Kino Lorber announced Urban Cowboy for release on 4K UHD.",
+  "source": "https://www.kinolorber.com/product/urban-cowboy"
+ },
+ {
+  "date": "2026-10-13",
+  "headline": "Kino Lorber announces The Last Lullaby on Blu-ray",
+  "label": "Kino Lorber",
+  "format": "Blu-ray",
+  "street": "2026-12-15",
+  "summary": "Kino Lorber announced The Last Lullaby for release on Blu-ray.",
+  "source": "https://www.kinolorber.com/product/the-last-lullaby"
+ },
+ {
+  "date": "2026-10-12",
+  "headline": "Shawscope Presents: Street Gangs of Hong Kong is up for pre-order",
+  "label": "Arrow Video",
+  "format": "Blu-ray",
+  "street": "2026-11-24",
+  "summary": "Shawscope Presents: Street Gangs of Hong Kong is up for pre-order from Arrow Video on Blu-ray.",
+  "source": "https://www.arrowvideo.com/p/blu-ray/shawscope-presents-street-gangs-of-hong-kong-limited-edition-blu-ray/18017688/"
+ },
+ {
+  "date": "2026-10-12",
+  "headline": "Kino Lorber announces Return to Paradise on Blu-ray",
+  "label": "Kino Lorber",
+  "format": "Blu-ray",
+  "street": "2026-12-08",
+  "summary": "Kino Lorber announced Return to Paradise for release on Blu-ray.",
+  "source": "https://www.kinolorber.com/product/return-to-paradise"
+ },
+ {
+  "date": "2026-10-12",
+  "headline": "Kino Lorber announces Reservation Road on Blu-ray",
+  "label": "Kino Lorber",
+  "format": "Blu-ray",
+  "street": "2026-12-08",
+  "summary": "Kino Lorber announced Reservation Road for release on Blu-ray.",
+  "source": "https://www.kinolorber.com/product/reservation-road"
  }
 ]
