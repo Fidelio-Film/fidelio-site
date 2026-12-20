@@ -27,23 +27,40 @@
     return j;
   }
 
+  const KINDS = { announced: 'Announced', preorder_open: 'Pre-order', out_today: 'Out today', price_drop: 'Price drop', sale: 'Sale', new_date: 'New date', slate: 'Slate', review: 'Review' };
+  const row = (s, i) => `<li><span class="t"><span class="h">${esc(s.headline || '(no headline)')}</span><span class="m">${esc(s.day || '')} · ${esc(KINDS[s.kind] || s.kind || '')}${s.label ? ' · ' + esc(s.label) : ''}${s.edited ? ' · edited' : ''}</span></span><button class="btn quiet" data-i="${i}">Edit</button></li>`;
+  function list(res, stories) {
+    res.innerHTML = stories.map(row).join('');
+    res.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => open(stories[Number(b.dataset.i)].id)));
+  }
+
+  // The page opens on the newest stories, an Edit button beside each (Nick, 19 Dec 2026); the box above narrows it to a title, a link or an id.
   function findScreen(note) {
-    $main.innerHTML = `<h1 class="opener">Find a story</h1>
-      <form class="find" id="f"><input id="q" type="search" placeholder="A title, a story link or an id" autocomplete="off" aria-label="Find a story"><button class="btn" type="submit">Find</button></form>
+    $main.innerHTML = `<h1 class="opener">Stories</h1>
+      <form class="find" id="f"><input id="q" type="search" placeholder="Find by title, story link or id" autocomplete="off" aria-label="Find a story"><button class="btn" type="submit">Find</button></form>
       <p class="${note && note.err ? 'msg err' : 'msg'}" id="note">${esc(note && note.text)}</p><ul class="results" id="res"></ul>`;
-    const q = document.getElementById('q');
-    q.focus();
+    const q = document.getElementById('q'), res = document.getElementById('res'), nt = document.getElementById('note');
+    const say = (text, err) => { nt.className = err ? 'msg err' : 'msg'; nt.textContent = text; };
+    async function feed() {
+      if (!(note && note.text)) say('Reading the newest stories.');
+      try {
+        const { stories = [] } = await call({ op: 'recent' });
+        if (!(note && note.text)) say(stories.length ? '' : 'No live story yet.');
+        list(res, stories);
+      } catch (err) { if (err.message !== 'signed-out') say(err.message, true); }
+    }
     document.getElementById('f').addEventListener('submit', async (e) => {
       e.preventDefault();
-      const res = document.getElementById('res'), nt = document.getElementById('note');
-      nt.className = 'msg'; nt.textContent = 'Looking.'; res.innerHTML = '';
+      note = null;
+      if (!q.value.trim()) return feed();
+      say('Looking.'); res.innerHTML = '';
       try {
         const { stories = [] } = await call({ op: 'find', q: q.value });
-        nt.textContent = stories.length ? '' : 'No story matches that.';
-        res.innerHTML = stories.map((s, i) => `<li><button data-i="${i}"><span class="h">${esc(s.headline)}</span><span class="m">${esc(s.kind || '')} · ${esc(s.tag || '')} · ${s.live === false ? 'not live' : 'live'} · ${esc(s.day || '')}</span></button></li>`).join('');
-        res.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => open(stories[Number(b.dataset.i)].id)));
-      } catch (err) { if (err.message !== 'signed-out') { nt.className = 'msg err'; nt.textContent = err.message; } }
+        say(stories.length ? '' : 'No story matches that.');
+        list(res, stories);
+      } catch (err) { if (err.message !== 'signed-out') say(err.message, true); }
     });
+    feed();
   }
 
   async function open(id) {
@@ -54,7 +71,7 @@
 
   function editScreen(s, note) {
     const tags = TAGS.includes(s.tag) || !s.tag ? TAGS : TAGS.concat([s.tag]);
-    $main.innerHTML = `<button class="back" id="back">← Find another story</button>
+    $main.innerHTML = `<button class="back" id="back">← All stories</button>
       <div class="edit"><h1 class="opener">Edit story</h1>
       <p class="reading">${esc(s.kind || '')}${s.live === false ? ' · withdrawn or not live' : ''}${s.edited && s.edited.at ? ` · last edited ${esc(String(s.edited.at).slice(0, 16).replace('T', ' '))}` : ''}</p>
       <label for="headline">Headline</label><input id="headline" value="${esc(s.headline)}" maxlength="140">
