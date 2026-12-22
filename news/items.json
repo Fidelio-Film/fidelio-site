@@ -1,15 +1,6 @@
 [
  {
   "date": "2026-12-18",
-  "headline": "Arrow Video announces Poseidon on 4K and Blu-ray",
-  "label": "Arrow Video",
-  "format": "4K UHD + Blu-ray",
-  "street": "",
-  "summary": "Arrow Video announced Poseidon for release on 4K UHD and Blu-ray.",
-  "source": "https://www.arrowvideo.com/p/4k/poseidon-4k-uhd/18193991/"
- },
- {
-  "date": "2026-12-18",
   "headline": "Arrow Video announces Swordfish on Blu-ray",
   "label": "Arrow Video",
   "format": "Blu-ray",
@@ -19,11 +10,11 @@
  },
  {
   "date": "2026-12-18",
-  "headline": "Arrow Video announces Poseidon on Blu-ray",
+  "headline": "Arrow Video announces Poseidon on 4K and Blu-ray",
   "label": "Arrow Video",
-  "format": "Blu-ray",
+  "format": "4K UHD + Blu-ray",
   "street": "2027-02-22",
-  "summary": "Arrow Video announced Poseidon for release on Blu-ray, with the disc due out on February 22, 2027.",
+  "summary": "Arrow Video announced Poseidon for release on 4K UHD and Blu-ray, with the disc due out on February 22, 2027.",
   "source": "https://www.arrowfilms.com/p/blu-ray/poseidon-blu-ray/18193988/"
  },
  {
@@ -91,6 +82,33 @@
  },
  {
   "date": "2026-12-15",
+  "headline": "Lionsgate Limited announces Clown on 4K and Blu-ray",
+  "label": "Lionsgate Limited",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-01-19",
+  "summary": "Lionsgate Limited announced Clown for release on 4K UHD and Blu-ray, with the disc due out on January 19, 2027.",
+  "source": "https://lionsgatelimited.com/products/clown-4k-steelbook"
+ },
+ {
+  "date": "2026-12-15",
+  "headline": "Lionsgate Limited announces Clerks III on 4K and Blu-ray, also on VHS",
+  "label": "Lionsgate Limited",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-01-19",
+  "summary": "Lionsgate Limited announced Clerks III for release on 4K UHD and Blu-ray, with the disc due out on January 19, 2027.",
+  "source": "https://lionsgatelimited.com/products/clerks-iii-vhs-be-kind-rewind-edition"
+ },
+ {
+  "date": "2026-12-15",
+  "headline": "Lionsgate Limited announces Clerks II on 4K and Blu-ray, also on VHS",
+  "label": "Lionsgate Limited",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-01-19",
+  "summary": "Lionsgate Limited announced Clerks II for release on 4K UHD and Blu-ray, with the disc due out on January 19, 2027.",
+  "source": "https://lionsgatelimited.com/products/clerks-ii-vhs-be-kind-rewind-edition"
+ },
+ {
+  "date": "2026-12-15",
   "headline": "Criterion announces March 2027 releases",
   "label": "The Criterion Collection",
   "format": "4K UHD + Blu-ray",
@@ -153,7 +171,7 @@
   "source": "https://www.arrowfilms.com/p/4k/rocknrolla-limited-edition-4k-uhd/18186116/"
  },
  {
-  "date": "2026-12-13",
+  "date": "2026-12-12",
   "headline": "Unearthed Films announces Trauma on Blu-ray",
   "label": "Unearthed Films",
   "format": "Blu-ray",
@@ -235,15 +253,6 @@
  },
  {
   "date": "2026-11-11",
-  "headline": "Severin Films announces Russ Meyer's Common-Law Cabin on 4K and Blu-ray",
-  "label": "Severin Films",
-  "format": "4K UHD + Blu-ray",
-  "street": "2027-02-23",
-  "summary": "Severin Films announced Russ Meyer's Common-Law Cabin for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
-  "source": "https://severinfilms.com/products/russ-meyers-common-law-cabin-2-disc-4k-uhd-w-slipcover"
- },
- {
-  "date": "2026-11-11",
   "headline": "Severin Films announces Russ Meyer's Cherry, Harry & Raquel! on 4K and Blu-ray",
   "label": "Severin Films",
   "format": "4K UHD + Blu-ray",
@@ -259,6 +268,15 @@
   "street": "2027-02-23",
   "summary": "Severin Films announced Russ Meyer's Blacksnake! for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
   "source": "https://severinfilms.com/products/russ-meyers-blacksnake-2-disc-4k-uhd-w-slipcover"
+ },
+ {
+  "date": "2026-11-10",
+  "headline": "Severin Films announces Russ Meyer's Common-Law Cabin on 4K and Blu-ray",
+  "label": "Severin Films",
+  "format": "4K UHD + Blu-ray",
+  "street": "2027-02-23",
+  "summary": "Severin Films announced Russ Meyer's Common-Law Cabin for release on 4K UHD and Blu-ray, with the disc due out on February 23, 2027.",
+  "source": "https://severinfilms.com/products/russ-meyers-common-law-cabin-2-disc-4k-uhd-w-slipcover"
  },
  {
   "date": "2026-11-02",
@@ -343,21 +361,21 @@
  },
  {
   "date": "2026-10-21",
-  "headline": "Arrow Video announces Pedicab Driver on 4K and Blu-ray",
-  "label": "Arrow Video",
-  "format": "4K UHD + Blu-ray",
-  "street": "2026-12-14",
-  "summary": "Arrow Video announced Pedicab Driver for release on 4K UHD and Blu-ray.",
-  "source": "https://www.arrowfilms.com/p/pedicab-driver-limited-edition-blu-ray/18077897/"
- },
- {
-  "date": "2026-10-21",
   "headline": "Arrow Video announces Logan's Run on 4K and Blu-ray",
   "label": "Arrow Video",
   "format": "4K UHD + Blu-ray",
   "street": "2026-12-14",
   "summary": "Arrow Video announced Logan's Run for release on 4K UHD and Blu-ray.",
   "source": "https://www.arrowfilms.com/p/logans-run-limited-edition-blu-ray/18077903/"
+ },
+ {
+  "date": "2026-10-21",
+  "headline": "Arrow Video announces Pedicab Driver on 4K and Blu-ray",
+  "label": "Arrow Video",
+  "format": "4K UHD + Blu-ray",
+  "street": "2026-12-14",
+  "summary": "Arrow Video announced Pedicab Driver for release on 4K UHD and Blu-ray.",
+  "source": "https://www.arrowfilms.com/p/pedicab-driver-limited-edition-blu-ray/18077897/"
  },
  {
   "date": "2026-10-21",
@@ -374,7 +392,7 @@
   "label": "Kino Lorber",
   "format": "4K UHD",
   "street": "2026-12-22",
-  "summary": "Kino Lorber announced The Nutty Professor for release on 4K UHD, with the disc due out on December 22, 2026.",
+  "summary": "Kino Lorber announced The Nutty Professor for release on 4K UHD.",
   "source": "https://www.kinolorber.com/product/the-nutty-professor"
  },
  {
