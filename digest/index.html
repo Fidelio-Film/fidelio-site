@@ -30,53 +30,58 @@
 </div>
 <script>
 // The Digest link door (Design ruling 22 rule 5; app issue #868).
-// Each Digest link opens /digest?l=<signed token>. This page POSTs the link's own
-// action on load, then offers the other choices. No cookies, no sign-in, no tracking.
+// Each link opens /digest?l=<signed token>. Opening the page only READS the choice (a GET, which
+// changes nothing), so a link scanner or a forwarded copy stops nobody's issue; the one button
+// changes it. The mail apps' own Unsubscribe button doesn't use this page: it goes straight to
+// the function and works at once. No cookies, no sign-in, no tracking.
 const FUNCTION_URL = 'https://xtnxvgpbqhzgldrjvvcj.supabase.co/functions/v1/app-digest'; // merge only once the function is deployed
 
 const SAY = {weekly:"You’ll get The Trades on Fridays.", off:"You won’t get The Trades."};
-const ASK = {weekly:"Send it on Fridays again", off:"Turn The Trades off"};
+const ASK = {weekly:"Send it on Fridays again", off:"Stop The Trades"};
 const $ = id => document.getElementById(id);
 const token = new URLSearchParams(location.search).get('l');
 
 function show(text, note){ $('msg').textContent = text; if(note){ $('note').textContent = note; $('note').hidden = false; } else { $('note').hidden = true; } }
-function fail(status){
+function fail(status, retry){
   $('choices').hidden = true;
   if(status === 410) show("This link has expired.", "Use the links in your most recent issue.");
   else if(status === 400) show("This link doesn’t work.", "Use the links in your most recent issue.");
-  else { show("That didn’t go through.", "Nothing changed. Try again in a moment."); offer(null, true); }
+  else { show("That didn’t go through.", "Try again in a moment."); offer(null, retry); }
 }
 function offer(state, retry){
   const ul = $('choices'); ul.textContent = '';
   const keys = retry ? [] : ['weekly','off'].filter(k => k !== state);
   keys.forEach(k => { const li = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.textContent = ASK[k]; b.onclick = () => send(k); li.append(b); ul.append(li); });
-  if(retry){ const li = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.textContent = 'Try again'; b.onclick = () => send(null); li.append(b); ul.append(li); }
+  if(retry){ const li = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.textContent = 'Try again'; b.onclick = retry; li.append(b); ul.append(li); }
   ul.hidden = false;
+}
+function answer(j){
+  const state = j.state === 'daily' ? 'weekly' : j.state; // a saved daily is sent on Fridays
+  if(!SAY[state]) return false;
+  show(SAY[state]); offer(state);
+  return true;
+}
+async function look(){
+  $('choices').querySelectorAll('button').forEach(b => b.disabled = true);
+  try{
+    const r = await fetch(FUNCTION_URL + '?l=' + encodeURIComponent(token), {credentials:'omit', referrerPolicy:'no-referrer'});
+    if(!r.ok) return fail(r.status, look);
+    const j = await r.json();
+    if(!answer(j)) return fail(0, look);
+    if(j.email_hint){ $('hint').textContent = 'For ' + j.email_hint; $('hint').hidden = false; }
+  }catch(e){ fail(0, look); }
 }
 async function send(set){
   $('choices').querySelectorAll('button').forEach(b => b.disabled = true);
+  const again = () => send(set);
   try{
-    const body = set ? {l: token, set} : {l: token};
-    const r = await fetch(FUNCTION_URL, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body), credentials:'omit', referrerPolicy:'no-referrer'});
-    if(!r.ok) return fail(r.status);
-    const j = await r.json();
-    const state = j.state === 'unsubscribe' ? 'off' : j.state === 'daily' ? 'weekly' : j.state; // a saved daily is sent on Fridays
-    if(!SAY[state]) return fail(0);
-    show(SAY[state]); offer(state, false);
-    hint();
-  }catch(e){ fail(0); }
-}
-async function hint(){
-  if($('hint').textContent) return;
-  try{
-    const r = await fetch(FUNCTION_URL + (FUNCTION_URL.includes('?') ? '&' : '?') + 'l=' + encodeURIComponent(token), {credentials:'omit', referrerPolicy:'no-referrer'});
-    if(!r.ok) return;
-    const j = await r.json();
-    if(j.email_hint){ $('hint').textContent = 'For ' + j.email_hint; $('hint').hidden = false; }
-  }catch(e){}
+    const r = await fetch(FUNCTION_URL, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({l: token, set}), credentials:'omit', referrerPolicy:'no-referrer'});
+    if(!r.ok) return fail(r.status, again);
+    if(!answer(await r.json())) fail(0, again);
+  }catch(e){ fail(0, again); }
 }
 if(!FUNCTION_URL) show("The Trades isn’t sending yet.", "This page will work once the first issue goes out.");
 else if(!token) show("This link is incomplete.", "Use the links in your most recent issue.");
-else send(null);
+else look();
 </script>
 </body></html>
