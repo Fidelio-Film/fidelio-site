@@ -197,9 +197,18 @@
     $main.innerHTML = `<div class="gate-screen"><h1 class="opener">This page is private</h1>
       <p class="reading">${note ? esc(note) : 'Sign in with the Apple ID Fidelio knows you by.'}</p>
       <button class="signin" id="signin" ${ready ? '' : 'disabled'}>${APPLE_SVG}Sign in with Apple</button>
-      ${ready ? '' : '<p class="note">Sign in is not switched on yet: it needs the Services ID from Apple.</p>'}</div>`;
+      <p class="reading">Or have a one-time link mailed to your own address.</p>
+      <button class="signin" id="maillink">Email me a sign-in link</button><p class="note" id="mailnote"></p>
+      ${ready ? '' : '<p class="note">Sign in with Apple is not switched on yet: it needs the Services ID from Apple.</p>'}</div>`;
     const b = document.getElementById('signin');
     if (ready) b.addEventListener('click', signInWithApple);
+    const mb = document.getElementById('maillink');
+    mb.addEventListener('click', async () => {
+      mb.disabled = true;
+      try { await fetch(`${SUPABASE_URL}/functions/v1/app-insights-login`, { method: 'POST', headers: { apikey: PUBLISHABLE_KEY, 'content-type': 'application/json' }, body: '{}' }); } catch (e) { /* the answer is the same either way */ }
+      document.getElementById('mailnote').textContent = 'If this page knows your address, a link is on its way. Open it on this device. It works once.';
+      setTimeout(() => { mb.disabled = false; }, 60000);
+    });
   }
 
   async function signInWithApple() {
@@ -240,6 +249,9 @@
      except to the function, which decides who may read. */
   const m = /(?:^#|&)token=([^&]+)/.exec(location.hash);
   if (m) { token.set(decodeURIComponent(m[1])); history.replaceState(null, '', location.pathname); }
+  /* The one-time mailed link (app-insights-login) lands here as #access_token=...&...: same move, same clearing of the address. */
+  const ma = /(?:^#|&)access_token=([^&]+)/.exec(location.hash);
+  if (ma) { token.set(decodeURIComponent(ma[1])); history.replaceState(null, '', location.pathname); }
 
   // Layout preview only: a local file defines window.__INSIGHTS_PREVIEW__ before this script runs.
   // The page that ships never loads one, so it cannot show a figure that is not real.
